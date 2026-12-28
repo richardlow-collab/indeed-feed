@@ -2,7 +2,205 @@
 <source>
   <publisher>Sourceo Pte Ltd</publisher>
   <publisherurl>https://www.sourceo.io/</publisherurl>
-  <lastBuildDate>Sun, 27 Dec 2026 15:46:15 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 15:48:42 GMT</lastBuildDate>
+  <job>
+    <referencenumber><![CDATA[6b3162d13e32774706c726f9]]></referencenumber>
+    <requisitionid><![CDATA[6b3162d13e32774706c726f9]]></requisitionid>
+    <url><![CDATA[https://dcjobs.asia/job/6b3162d13e32774706c726f9?src=indeed]]></url>
+    <title><![CDATA[Technical Lead, Application Development (Java Full Stack)]]></title>
+    <date><![CDATA[2026-12-27T19:11:13.427Z]]></date>
+    <company><![CDATA[Colt DCS]]></company>
+    <city><![CDATA[Bangalore, IN]]></city>
+    <state><![CDATA[IN]]></state>
+    <country><![CDATA[IN]]></country>
+    <description><![CDATA[<h3>What you will do</h3>
+<ul>
+<li>Design, develop, and maintain scalable enterprise applications using Angular, Spring Boot, and Java.</li>
+<li>Develop responsive and user-friendly web interfaces using Angular, TypeScript, HTML5, CSS3, and modern UI frameworks.</li>
+<li>Build and maintain RESTful APIs and microservices using Spring Boot and Java.</li>
+<li>Develop data-intensive UI applications</li>
+</ul>
+<ul>
+<li>Collaborate with architects, product owners, business analysts, and QA teams to deliver high-quality solutions.</li>
+<li>Participate in application architecture, design reviews, and technical decision-making.</li>
+<li>Ensure application security, performance, scalability, and maintainability.</li>
+<li>Perform code reviews and mentor junior developers.</li>
+<li>Integrate applications with third-party systems, databases, and cloud services.</li>
+<li>Troubleshoot production issues and provide timely resolutions.</li>
+<li>Contribute to CI/CD implementation, DevOps practices, and automation initiatives.</li>
+<li>Follow Agile/Scrum methodologies and participate in sprint planning, grooming, and retrospectives.</li>
+</ul>
+<h3>What we're looking for</h3>
+<h3><b>Frontend</b></h3>
+<ul>
+<li>Angular (v10+ preferred)</li>
+</ul>
+<ul>
+<li>React.js with TypeScript</li>
+</ul>
+<ul>
+<li>JavaScript (ES6+)</li>
+</ul>
+<ul>
+<li>HTML5, CSS3, SCSS</li>
+</ul>
+<ul>
+<li>Angular Material / Bootstrap</li>
+</ul>
+<ul>
+<li>Node Js</li>
+</ul>
+<ul>
+<li>Responsive Web Design</li>
+</ul>
+<h3><b>Backend</b></h3>
+<ul>
+<li>Java 8/11/17/21+</li>
+</ul>
+<ul>
+<li>Spring Boot</li>
+</ul>
+<ul>
+<li>Spring MVC</li>
+</ul>
+<ul>
+<li>Spring Security</li>
+</ul>
+<ul>
+<li>Spring Data JPA</li>
+</ul>
+<ul>
+<li>Hibernate/JPA</li>
+</ul>
+<ul>
+<li>Microservices Architecture</li>
+</ul>
+<ul>
+<li>Kafka ,Temporal</li>
+</ul>
+<h3><b>API &amp; Integration</b></h3>
+<ul>
+<li>REST APIs</li>
+</ul>
+<ul>
+<li>SOAP Services (preferred)</li>
+</ul>
+<ul>
+<li>API Gateway</li>
+</ul>
+<ul>
+<li>AG Grid</li>
+</ul>
+<ul>
+<li>JSON/XML</li>
+</ul>
+<ul>
+<li>JWT/OAuth2 Authentication</li>
+</ul>
+<ul>
+<li>Mapbox / Google Maps, GeoJSON</li>
+</ul>
+<ul>
+<li>Messaging platforms such as Kafka or RabbitMQ</li>
+</ul>
+<ul>
+<li>Geolocation and mapping capabilities</li>
+</ul>
+<h3><b>Database</b></h3>
+<ul>
+<li>Oracle</li>
+</ul>
+<ul>
+<li>PostgreGIS</li>
+</ul>
+<ul>
+<li>MongoDB</li>
+</ul>
+<ul>
+<li>SQL performance tuning</li>
+</ul>
+<ul>
+<li>Database design and optimization</li>
+</ul>
+<h3><b>Cloud &amp; DevOps</b></h3>
+<ul>
+<li>Docker</li>
+</ul>
+<ul>
+<li>Kubernetes</li>
+</ul>
+<ul>
+<li>CI/CD pipelines</li>
+</ul>
+<ul>
+<li>Maven</li>
+</ul>
+<ul>
+<li>Jenkins, GitHub Actions, or Azure DevOps</li>
+</ul>
+<ul>
+<li>Greate to have AWS, Azure, or GCP exposure</li>
+</ul>
+<h3>What we offer you:</h3>
+<h3><b>Looking to make a mark?</b></h3>
+<p>At Colt, you’ll make a difference. Because around here, we empower people. We don’t tell you what to do.</p>
+<p>Instead, we employ people we trust, who come together across the globe to create intelligent solutions.</p>
+<p>Our global teams are full of ambitious, driven people, all working together towards one shared purpose: to put the power of the digital universe in the hands of our customers wherever, whenever and however they want.</p>
+<p>We give our people the opportunity to inspire and lead teams, and work on projects that connect people, cities, businesses, and ideas. We want you to help us change the world, for the better.</p>
+<h3><b>Diversity and inclusion</b></h3>
+<ul>
+<li>Inclusion and valuing diversity of thought and experience are at the heart of our culture here at Colt. From day one, you’ll be encouraged to be yourself because we believe that’s what helps our people to thrive. We welcome people with diverse backgrounds and experiences, regardless of their gender identity or expression, sexual orientation, race, religion, disability, neurodiversity, age, marital status, pregnancy status, or place of birth.</li>
+</ul>
+<p>Most recently we have:</p>
+<ul>
+<li>Signed the UN Women Empowerment Principles which guide our Gender Action Plan</li>
+</ul>
+<ul>
+<li>Trained 60 (and growing) Colties to be Mental Health First Aiders</li>
+</ul>
+<ul>
+<li>Please speak with a member of our recruitment team if you require adjustments to our recruitment process to support you. For more information about our Inclusion and Diversity agenda, visit our [DEI pages](https://www.colt.net/about/inclusion-diversity/).</li>
+</ul>
+<h3>Benefits</h3>
+<p>Our benefits support you through all parts of life, for both physical and mental health.</p>
+<ul>
+<li>Flexible working hours and the option to work from home.</li>
+<li>Extensive induction program with experienced mentors and buddies.</li>
+<li>Opportunities for further development and educational opportunities.</li>
+<li>Global Family Leave Policy.</li>
+<li>Employee Assistance Program.</li>
+<li>Internal inclusion &amp; diversity employee networks.</li>
+</ul>
+<h3><b>A global network</b></h3>
+<ul>
+<li>When you join Colt you become part of our global network. We are proud of our colleagues and the stories and experience they bring – take a look at ‘Our People’ site including our Empowered Women in Tech.</li>
+</ul>
+<p><b>Job Segment:</b> Java, Developer, Application Developer, ERP, Database, Technology</p>]]></description>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <email><![CDATA[richard.low@sourceo.io]]></email>
+  </job>
+  <job>
+    <referencenumber><![CDATA[6b31570ca042ca1a5fb3b5f1]]></referencenumber>
+    <requisitionid><![CDATA[6b31570ca042ca1a5fb3b5f1]]></requisitionid>
+    <url><![CDATA[https://dcjobs.asia/job/6b31570ca042ca1a5fb3b5f1?src=indeed]]></url>
+    <title><![CDATA[Specialist, HR Business Partner]]></title>
+    <date><![CDATA[2026-12-27T18:21:00.439Z]]></date>
+    <company><![CDATA[Carrier]]></company>
+    <city><![CDATA[Fuji]]></city>
+    <state><![CDATA[JP]]></state>
+    <country><![CDATA[JP]]></country>
+    <description><![CDATA[<p>Location</p>
+<p>Add</p>
+<ul>
+<li>Human Resources, Fuji, Shizuoka, Japan[Remove](#)</li>
+<li>[Remove](#)</li>
+</ul>
+<p>Want to be the first to know about a job opportunity that matches your profile? Make sure you click this box so our Carrier Recruitment Team can contact you proactively in case of an interesting job opportunity for youSelectYes</p>
+<p>Confirm Email</p>
+<p>Subscribe</p>]]></description>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <email><![CDATA[richard.low@sourceo.io]]></email>
+  </job>
   <job>
     <referencenumber><![CDATA[6b3013b51c2c056ea2a81539]]></referencenumber>
     <requisitionid><![CDATA[6b3013b51c2c056ea2a81539]]></requisitionid>
@@ -13777,79 +13975,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6b2ac382bfded0b89600415a]]></referencenumber>
-    <requisitionid><![CDATA[6b2ac382bfded0b89600415a]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b2ac382bfded0b89600415a?src=indeed]]></url>
-    <title><![CDATA[西门子智能基础设施集团 项目型业务销售工程师（南京）]]></title>
-    <date><![CDATA[2026-12-22T18:37:54.840Z]]></date>
-    <company><![CDATA[Siemens]]></company>
-    <city><![CDATA[Nanjing]]></city>
-    <state><![CDATA[Jiangsu]]></state>
-    <country><![CDATA[CN]]></country>
-    <description><![CDATA[<h3>一、公司简介</h3>
-<p>加入西门子智能基础设施集团，成为零碳先锋，共创明日世界！</p>
-<p>西门子智能基础设施集团 (Siemens Smart Infrastructure, SI) 的业务涵盖能源系统、楼宇和工业，旨在通过集成软硬件、产品、系统和解决方案，改善人们的生活和工作方式，显著提高效率和可持续性。我们致力于打造更低碳、更智能、更灵活的基础设施，在楼宇科技、智慧园区、数据中心等领域，都有我们成功的项目案例。</p>
-<p>SI销售团队不仅是业务开拓者，更是SI的形象大使。团队成员掌握前沿的数字化技术、产品知识和行业信息，凭借优质的业务能力和服务赢得了客户的高度评价。同时，我们提供完善的培养机制，帮助销售伙伴保持敏锐的市场洞察力，更好发现市场潜在机遇。我们深入了解客户需求，并帮助客户找到真正满足需求的智能系统解决方案。</p>
-<p>在智能基础设施销售单元，我们期待智慧配电销售人才可以推动中低压领域发展。</p>
-<h3>二、岗位名称</h3>
-<p>项目型业务 销售工程师（南京属地）</p>
-<h3>三、工作地点</h3>
-<p>南京（常驻本地，适应出差）</p>
-<h3>四、岗位职责</h3>
-<ul>
-<li>属地市场开发与客户经营</li>
-</ul>
-<p>负责南京（包含郊县）工业、商业建筑、政府公建、产业园、新能源、数据中心等市场开拓；维护设计院、总包工程商、系统集成商、终端业主、地方国企、开发区平台公司等核心渠道资源，搭建稳定的属地客户体系。</p>
-<ul>
-<li>全周期项目跟进与落地</li>
-</ul>
-<p>独立负责中低压配电、智慧楼宇电气、智能基础设施类项目全流程销售工作，包含线索挖掘、需求对接、方案交流、技术宣讲、招投标跟进、商务谈判、合同签订、回款推进，完整把控长周期项目型业务，确保年度销售指标达成。</p>
-<ul>
-<li>技术对接与方案赋能</li>
-</ul>
-<p>配合售前技术、产品、方案团队，结合客户项目工况与需求，输出适配的西门子产品及解决方案；精准传递产品技术优势、项目案例与交付能力，解决客户技术疑问，提升项目中标率。</p>
-<ul>
-<li>市场信息与竞品分析</li>
-</ul>
-<p>持续跟进南京属地基建、工业技改、新建园区、公建配套等项目动态；跟踪行业政策、市场趋势、竞品动态（施耐德、ABB、维谛等），输出市场分析，优化属地销售策略。</p>
-<ul>
-<li>项目风险与回款管理</li>
-</ul>
-<p>把控项目商务风险、交付节点对接，跟进合同履约、验收及回款工作；建立项目台账，定期复盘项目得失，保障业务健康运转。</p>
-<ul>
-<li>内部协同与指标达成</li>
-</ul>
-<p>对接公司技术、商务、交付、售后团队，推进项目落地；完成公司下达的年度销售额、新客户开发、重点项目突破等各项考核指标。</p>
-<h3>五、任职要求</h3>
-<ul>
-<li>本科及以上学历</li>
-<li>3 年以上实战销售经验；熟悉中低压配电产品及市场状况者优先</li>
-<li>热爱销售工作，具有强烈的目标达成意识，具有较强的项目协调能力和沟通能力；</li>
-<li>具有敏锐的市场洞察力、业务分析能力及较强的业务推进能力；</li>
-<li>自我驱动力强，勇于接受挑战，具有团队合作精神4. 通用素养</li>
-</ul>
-<ul>
-<li>熟练使用 Office 办公软件，具备基础英文读写能力，可看懂产品英文资料；</li>
-</ul>
-<ul>
-<li>职业素养良好，诚信正直，适应属地办公及省内短途出差；</li>
-</ul>
-<ul>
-<li>认同外资企业工作模式，具备团队协作意识和长期稳定发展意愿。</li>
-</ul>
-<h3>六、薪资福利</h3>
-<ul>
-<li>丰厚的福利待遇，长期关怀的企业年金计划、灵活配置的商业保险、共同成长的员工股票计划等</li>
-<li>系统化的职业发展平台，多方面的课程资源与发展工具，从自身优势出发，个性化定制你的成长路径</li>
-<li>灵活的工作模式，使你保持韧性、与时俱进</li>
-<li>多元包容的企业氛围，和欣赏的人做喜欢的工作</li>
-<li>带薪年假，还有圣诞假等额外福利</li>
-<li>多种志愿者和社群活动，为你拓展职业网络，提供跨业务领域的交流机会，找到志同道合的伙伴</li>
-</ul>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6b2ac26e25d721aaa9731540]]></referencenumber>
     <requisitionid><![CDATA[6b2ac26e25d721aaa9731540]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6b2ac26e25d721aaa9731540?src=indeed]]></url>
@@ -27252,81 +27377,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6b257d152f78247ab8732352]]></referencenumber>
-    <requisitionid><![CDATA[6b257d152f78247ab8732352]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b257d152f78247ab8732352?src=indeed]]></url>
-    <title><![CDATA[(SSLS) Planning Engineer  闵行]]></title>
-    <date><![CDATA[2026-12-18T18:36:05.850Z]]></date>
-    <company><![CDATA[Siemens]]></company>
-    <city><![CDATA[Shanghai]]></city>
-    <state><![CDATA[Shanghai]]></state>
-    <country><![CDATA[CN]]></country>
-    <description><![CDATA[<h3>Main Responsibilities 主要职责</h3>
-<ul>
-<li>Manage the planning and scheduling tools (Opcenter APS), Basing on customer demand and production constrains to generate the middle/long-term plan and weekly production schedule (AIS/VCB/PP).</li>
-</ul>
-<p>管理计划工具(例如Opcenter APS)，基于客户需求及生产限制，制定中/长期计划及周排程。</p>
-<ul>
-<li>Follow up production planning fulfillment status, analysis for fulfillment rate and take leadership for action needed, actively coordinate problem shooting during the production process.</li>
-</ul>
-<p>追踪生产计划完成情况，分析生产计划完成率并制定应对措施，积极协调生产过程中的问题解决。</p>
-<ul>
-<li>Capacity management, balance customer demand and internal capacity, Optimize production plan.</li>
-</ul>
-<p>产能管理，平衡客户需求和内部产能，优化产能分配。</p>
-<ul>
-<li>Manage the demand planning tools (SAP), check MPS result, check the material status for each production line, make sure production started without missing parts.</li>
-</ul>
-<p>管理需求工具(例如SAP)，核查MPS结果，核查物料状况，确保无缺件启动生产。</p>
-<ul>
-<li>Fully support OM to implement the project management process, ensure deliver the product on time/quality, minimize finish goods, to realize company TO target.</li>
-</ul>
-<p>支持项目经理实施项目管理流程，确保按时/高质量交付产品，降低成品库，实现公司销售目标。</p>
-<ul>
-<li>Finish goods/WIP inventory management.</li>
-</ul>
-<p>成品及在制品库存管理。</p>
-<ul>
-<li>Production order control (including R&amp;D/CS orders &amp; Small orders), release and confirm production orders in SAP on time, issue picking list to warehouse.</li>
-</ul>
-<p>工单管控(含研发/售后及其他小订单项目工单)，按时释放及关闭工单，按时给仓库下达领料清单。</p>
-<ul>
-<li>KPI data updating and other related reports.</li>
-</ul>
-<p>KPI数据更新及其他相关报表。</p>
-<ul>
-<li>Perform other tasks / responsibilities assigned by the line manager.</li>
-</ul>
-<p>执行直线经理分配的其他任务/职责。</p>
-<h3>Main Requirements 主要职位要求</h3>
-<ul>
-<li>Bachelor’s Degree or above, major in Engineering/Logistics management preferred.</li>
-</ul>
-<p>本科或以上学历，工程类/物流管理类专业优先。</p>
-<ul>
-<li>3 years’ experience or above in production planning/order processing, Mechanical and Electrical industry is preferred.</li>
-</ul>
-<p>三年以上生产计划/订单执行领域工作经验，机械与电气行业优先。</p>
-<ul>
-<li>Good at ERP (SAP, Oracle and so on), APS related experience will be an advantage.</li>
-</ul>
-<p>熟练使用SAP, Oracle等ERP系统，拥有APS相关经验优先。</p>
-<ul>
-<li>Good at MS office, digitized skill on data mining and analysis will be an advantage (Power BI, Tableau, Python).</li>
-</ul>
-<p>熟练使用office软件，拥有数据分析技能优先(Power BI, Tableau, Python等)。</p>
-<ul>
-<li>Can use English as working language.</li>
-</ul>
-<p>可以使用英语作为工作语言。</p>
-<ul>
-<li>Team player, customer and result oriented.</li>
-</ul>
-<p>具有团队合作精神，且关注客户及结果导</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6b257d158aa2f8e3710bf0ff]]></referencenumber>
     <requisitionid><![CDATA[6b257d158aa2f8e3710bf0ff]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6b257d158aa2f8e3710bf0ff?src=indeed]]></url>
@@ -32185,124 +32235,6 @@
 <ul>
 <li>持有精益六西格玛黑带或绿带认证者优先考虑。</li>
 </ul>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b2425db176cf554406e293e]]></referencenumber>
-    <requisitionid><![CDATA[6b2425db176cf554406e293e]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b2425db176cf554406e293e?src=indeed]]></url>
-    <title><![CDATA[Product Support Manager]]></title>
-    <date><![CDATA[2026-12-17T18:11:39.673Z]]></date>
-    <company><![CDATA[Caterpillar]]></company>
-    <city><![CDATA[Mumbai]]></city>
-    <state><![CDATA[Maharashtra]]></state>
-    <country><![CDATA[IN]]></country>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<p><b>Role Definition</b></p>
-<p>Provides in-depth technical support and leads problem solving and quality implementation efforts for all supported products and services.</p>
-<p><b>Key Responsibilities (Surface Mining)</b></p>
-<ul>
-<li>Determining service level standards for customer service requests for product lines.</li>
-<li>Answering technical questions for complex issues and procedures or to handle technical problems with customers' products.</li>
-<li>Prioritize and implement product improvements related to customer issues and manage cost impact.</li>
-<li>Implementing service strategies for a given product to improve its repairability and maintenance.</li>
-<li>Developing in-depth knowledge of organizational products and programs, as well as capabilities of team members within the department.</li>
-</ul>
-<p><b>Scope &amp; Ownership</b></p>
-<ul>
-<li>Supports installed base of approximately 1500 plus active mining machines.</li>
-<li>Leads technical governance through PPM, DPPM, DSN, PIQ, CPI, Condition Monitoring, Warranty and Service Letter programs.</li>
-<li>Works directly with Gainwell, GMMCO, Product Groups, and major mining customers.</li>
-<li>Owns fleet availability, reliability improvement, lifecycle management, and dealer technical capability development.</li>
-</ul>
-<p>Fleet Reliability &amp; Technical Support</p>
-<ul>
-<li>Lead technical support for Caterpillar mining equipment operating across coal mines, metal mines, and infrastructure segments.</li>
-<li>Coordinate with dealers, Product Groups, and customers to resolve critical technical issues and improve fleet performance.</li>
-<li>Support root-cause analysis, corrective action implementation, and Continuous Product Improvement initiatives.</li>
-</ul>
-<p>Product Quality &amp; Service Excellence</p>
-<ul>
-<li>Drive Service Request closure and escalation management.</li>
-<li>Lead CPI investigations and implementation of containment and corrective actions.</li>
-<li>Ensure execution of safety and priority service letters.</li>
-<li>Implement service strategies that improve reliability, maintainability, and customer uptime.</li>
-</ul>
-<p>Condition Monitoring &amp; Predictive Maintenance</p>
-<ul>
-<li>Drive fleet enrolment, recommendation execution, backlog management, and governance reviews.</li>
-<li>Support predictive maintenance initiatives to reduce unscheduled downtime and optimize maintenance cost.</li>
-<li>Collaborate with dealers and customers to improve maintenance planning and lifecycle management.</li>
-</ul>
-<p>Warranty &amp; Commercial Governance</p>
-<ul>
-<li>Manage warranty and goodwill governance processes.</li>
-<li>Monitor commercial exposure and ensure proper application of warranty policy.</li>
-<li>Improve process discipline, issue identification, validation, and corrective actions.</li>
-<li>Drive cost-control initiatives while protecting customer satisfaction.</li>
-</ul>
-<p>Dealer Capability Development</p>
-<ul>
-<li>Responsible for Differentiated Dealer Capability (DDC) initiatives. Monitor component rebuild durability performance.</li>
-<li>Coach dealer technical teams on equipment management, diagnostics, reliability engineering, and maintenance best practices.</li>
-<li>Improve dealer capability through structured governance and training programs.</li>
-</ul>
-<p>Team Leadership &amp; People Development</p>
-<ul>
-<li>Lead and develop a high-performing Product Support organization.</li>
-<li>Build technical capability through coaching, mentoring, training, rotational assignments, and succession planning.</li>
-<li>Foster a culture of safety, accountability, customer focus, and continuous improvement.</li>
-<li>Strengthen collaboration across Caterpillar, dealers, and customers.</li>
-</ul>
-<p>Product Management &amp; Technical Services Collaboration</p>
-<ul>
-<li>Serve as the primary regional interface between India Mining customers, dealers, and the Product Management &amp; Technical Services organization</li>
-<li>Represent India customer requirements, fleet performance challenges, and dealer support needs in Physical Availability and Product Improvement forums.</li>
-<li>Lead engagement with global Product Groups and Technical Services teams to resolve critical machine performance, reliability, quality, and application issues impacting customer operations.</li>
-<li>Champion Continuous Product Improvement (CPI) opportunities by coordinating customer feedback, dealer observations, reliability data, and technical findings</li>
-<li>Support deployment of product enhancements, service programs, digital solutions, and technical initiatives developed by Product Management &amp; Technical Services teams.</li>
-</ul>
-<p><b>Critical Competencies</b></p>
-<ul>
-<li>Technical Excellence &amp; Fleet Reliability Management</li>
-</ul>
-<ul>
-<li>Product Problem Resolution</li>
-</ul>
-<ul>
-<li>Condition Monitoring &amp; Predictive Maintenance</li>
-</ul>
-<ul>
-<li>Customer Focus &amp; Service Excellence</li>
-</ul>
-<ul>
-<li>Data Analysis &amp; Diagnostics</li>
-</ul>
-<ul>
-<li>Consulting &amp; Technical Advisory</li>
-</ul>
-<ul>
-<li>Dealer Capability Development</li>
-</ul>
-<ul>
-<li>Leadership &amp; Team Development</li>
-</ul>
-<p><b>Leadership &amp; Behavior Expectations</b></p>
-<p>The successful candidate will demonstrate the following leadership behaviors:</p>
-<ul>
-<li>Customer First Mindset: Places customer success at the center of decision making, proactively identifying opportunities to improve customer outcomes, productivity, safety, and lifecycle value.</li>
-<li>Enterprise Collaboration: Builds strong partnerships across Caterpillar, dealers, customers, Product Groups, and global organizations to deliver integrated solutions.</li>
-<li>Inclusive Leadership: Creates an environment of trust, respect, and inclusion where diverse perspectives are valued and team members are empowered to contribute and grow.</li>
-<li>Accountability &amp; Ownership: Takes responsibility for commitments, follows through on actions, and drives timely execution while maintaining the highest ethical standards.</li>
-<li>Continuous Improvement Mindset: Seeks opportunities to improve processes, capabilities, customer experience, and business performance through innovation and learning.</li>
-<li>Talent Development: Invests in coaching, mentoring, and development of others to build a strong and sustainable leadership pipeline.</li>
-</ul>
-<p><b>Travel : Approx. 50% of the time</b></p>
-<p>This position requires working onsite five days a week.Relocation is available for this position.Visa Sponsorship is not available for this position. <b>Posting Dates:</b></p>
-<p>December 14, 2026 - December 27, 2026 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
@@ -45322,105 +45254,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6b20315af2a7ad7c58f7ed7e]]></referencenumber>
-    <requisitionid><![CDATA[6b20315af2a7ad7c58f7ed7e]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b20315af2a7ad7c58f7ed7e?src=indeed]]></url>
-    <title><![CDATA[Accounting Associate (A149)]]></title>
-    <date><![CDATA[2026-12-14T18:11:38.663Z]]></date>
-    <company><![CDATA[Caterpillar]]></company>
-    <city><![CDATA[Bangalore]]></city>
-    <state><![CDATA[Karnataka]]></state>
-    <country><![CDATA[IN]]></country>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Description</h3>
-<p><b>Your Impact Shapes the World at Caterpillar Inc</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Summary</h3>
-<p>We are seeking a skilled<b>Accounting Associate</b>to join <b>India Analytics CoE</b> -<b>Global Finance Services Division.</b></p>
-<p>The Incumbent would perform various routine accounting tasks in support of an operating unit.</p>
-<p>The preference for this role is to be based out of <b>Bangalore Whitefield Office, KA -India</b></p>
-<h3>What you will do</h3>
-<ul>
-<li>Responding to inquiries and contacting other departments or vendors to resolve a variety of problems.</li>
-<li>Creating reports on financial performance for internal and external use.</li>
-<li>Upon request, take part in special projects and ad hoc reporting requests.</li>
-<li>Maintain, implement, and adhere to internal controls while ensuring that accounting procedures comply with GAAP.</li>
-</ul>
-<p><b>What you will have</b></p>
-<ul>
-<li>Requires a fresher certified accountant with college degree in accounting and training experience in accounting preferably in a manufacturing environment.</li>
-<li>Part Qualified with 2-3 years of experience(CA/CMA),postgraduate or an MBA.</li>
-<li>Good accounting background, thorough knowledge of accounting flow and related methods.</li>
-<li>Effective communications skills and a good understanding of computer systems especially in MS-Office and Financial Analytics Tool (Power BI, Tableau, Power Apps. etc.).</li>
-<li><b>This position requires candidate to work a 5-day -a -week schedule in the Office.</b></li>
-<li><b>Shift Timing: 01:00PM -10:00PM IST</b></li>
-</ul>
-<p><b>Skills desired:</b></p>
-<p><b>Accuracy and Attention to Detail</b>: Understanding the necessity and value of accuracy; ability to complete tasks with high levels of precision. Level Extensive Experience:</p>
-<ul>
-<li>Evaluates and makes contributions to best practices.</li>
-<li>Processes large quantities of detailed information with high levels of accuracy.</li>
-<li>Productively balances speed and accuracy.</li>
-<li>Employs techniques for motivating personnel to meet or exceed accuracy goals.</li>
-<li>Implements a variety of cross-checking approaches and mechanisms.</li>
-<li>Demonstrates expertise in quality assurance tools, techniques, and standards.</li>
-</ul>
-<p><b>Analytical Thinking:</b> Knowledge of techniques and tools that promote effective analysis; ability to determine the root cause of organizational problems and create alternative solutions that resolve these problems. Level Extensive Experience:</p>
-<ul>
-<li>Seeks discrepancies and inconsistencies in available information; explains variances.</li>
-<li>Organizes and prioritizes the sequence of steps to be taken to remedy the situation.</li>
-<li>Identifies many possible causes for a problem based on prior experience and current research.</li>
-<li>Quantifies the costs, benefits, risks and chances for success before recommending a course of action.</li>
-<li>Approaches a complex problem by breaking it down into its component parts.</li>
-<li>Chooses among a diverse set of analytical tools according to the nature of the situation.</li>
-</ul>
-<p><b>Decision Making and Critical Thinking</b>: Knowledge of the decision-making process and associated tools and techniques; ability to accurately analyze situations and reach productive decisions based on informed judgment. Level Working Knowledge:</p>
-<ul>
-<li>Applies an assigned technique for critical thinking in a decision-making process.</li>
-<li>Identifies, obtains, and organizes relevant data and ideas.</li>
-<li>Participates in documenting data, ideas, players, stakeholders, and processes.</li>
-<li>Recognizes, clarifies, and prioritizes concerns.</li>
-<li>Assists in assessing risks, benefits and consideration of alternatives.</li>
-</ul>
-<p><b>Effective Communications</b>: Understanding of effective communication concepts, tools and techniques; ability to effectively transmit, receive, and accurately interpret ideas, information, and needs through the application of appropriate communication behaviors. Level Working Knowledge:</p>
-<ul>
-<li>Delivers helpful feedback that focuses on behaviors without offending the recipient.</li>
-<li>Listens to feedback without defensiveness and uses it for own communication effectiveness.</li>
-<li>Makes oral presentations and writes reports needed for own work.</li>
-<li>Avoids technical jargon when inappropriate.</li>
-<li>Looks for and considers non-verbal cues from individuals and groups.</li>
-</ul>
-<p><b>What you will get:</b></p>
-<ul>
-<li>Work Life Harmony</li>
-<li>Earned and medical leave.</li>
-<li>Relocation assistance</li>
-</ul>
-<p><b>Holistic Development</b></p>
-<ul>
-<li>Personal and professional development through Caterpillar ‘s employee resource groups across the globe</li>
-<li>Career developments opportunities with global prospects</li>
-</ul>
-<p><b>Health and Wellness</b></p>
-<ul>
-<li>Medical coverage -Medical, life and personal accident coverage</li>
-<li>Employee mental wellness assistance program</li>
-</ul>
-<p><b>Financial Wellness</b></p>
-<ul>
-<li>Employee investment plan</li>
-<li>Pay for performance -Annual incentive Bonus plan.</li>
-</ul>
-<p><b>Additional Information:</b></p>
-<p>Caterpillar is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status; however, as a global company, Caterpillar offers many job opportunities outside of the U.S. which can be found through our employment website at [www.caterpillar.com/careers](http://www.caterpillar.com/careers)</p>
-<p><b>Posting Dates:</b></p>
-<p>Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6b2031580f7bb052e3d62c39]]></referencenumber>
     <requisitionid><![CDATA[6b2031580f7bb052e3d62c39]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6b2031580f7bb052e3d62c39?src=indeed]]></url>
@@ -45613,251 +45446,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6b20314dc56d64a698e89d43]]></referencenumber>
-    <requisitionid><![CDATA[6b20314dc56d64a698e89d43]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b20314dc56d64a698e89d43?src=indeed]]></url>
-    <title><![CDATA[Sr. Data Engineer]]></title>
-    <date><![CDATA[2026-12-14T18:11:25.622Z]]></date>
-    <company><![CDATA[Caterpillar]]></company>
-    <city><![CDATA[Chennai]]></city>
-    <state><![CDATA[Tamil Nadu]]></state>
-    <country><![CDATA[IN]]></country>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Description</h3>
-<p><b>Your Impact Shapes the World at Caterpillar Inc</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Summary</h3>
-<p>We are seeking a skilled <b>Senior Data Engineer</b> to join our <b>Pricing Analytics – Enterprise Strategy - Global Financial Division Team</b>. you will design and build scalable data platforms, pipelines, and cloud solutions that power global pricing decisions. You will solve complex data challenges, lead technical design, and transform diverse data sources into trusted data products. Working with data scientists, analysts, engineers, and business stakeholders, you will help establish engineering standards and shape the future of data and AI-driven pricing.</p>
-<p>The preference for this role is to be based out of <b>Chennai, India</b></p>
-<h3>What You Will Do</h3>
-<ul>
-<li>Build infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources</li>
-<li>Identify, design, and implement internal process improvements: automating manual processes, optimizing data delivery, re-designing infrastructure for greater scalability</li>
-<li>Perform debugging, troubleshooting, modifications and testing of integration solutions</li>
-<li>Operationalize the developed jobs, processes and models.</li>
-<li>Create databases and infrastructure to process data at scale</li>
-<li>Create solutions and methods to monitor systems and solutions</li>
-<li>Automate code testing and pipelines</li>
-<li>Engage with business partners to participate in design and development of data integration/transformation solutions per functional requirements.</li>
-<li>Engage and actively seek industry perspectives through, continuous learning, peer groups, etc.</li>
-</ul>
-<p><b>What You Will Have:</b></p>
-<ul>
-<li><b>Data Pipeline Development:</b> Ability to design, build, and optimize scalable batch and real-time data pipelines that deliver trusted, high-quality data for analytics, reporting, and AI applications.</li>
-<li><b>Cloud Data Engineering:</b> Experience with cloud-based data platforms, storage, and processing technologies; ability to develop resilient, scalable, and secure data solutions.</li>
-<li><b>Data Modeling &amp; Integration:</b> Knowledge of data modeling, transformation, and integration techniques; ability to consolidate diverse data sources into well-governed, consumable data products.</li>
-<li><b>Data Observability &amp; Quality:</b> Experience implementing data quality frameworks, monitoring, testing, and automated validation to ensure reliable and trusted data assets.</li>
-<li><b>Collaboration &amp; Business Impact:</b> Ability to partner with cross-functional teams to understand business needs and deliver data solutions that support pricing decisions, analytics, automation, and AI-enabled outcomes.</li>
-</ul>
-<p><b>Top Candidates Will Have:</b></p>
-<ul>
-<li>Extensive experience in designing and developing software applications in Python.</li>
-<li>Experience with AI assisted software development (ex. Github Copilot, Cursor, Codex, etc)</li>
-<li>Extensive experience working with Git version control</li>
-<li>Extensive experience deploying software using CI/CD tools such as Github Actions, Azure Devops etc.</li>
-<li>Experience with AWS components such as Bedrock, Lambda, Fargate, S3, Sagemaker, IAM and RDS</li>
-<li>Experience with databases such as PostgreSQL, Snowflake, Oracle, etc.</li>
-<li>Demonstrated strong learning ability and a proactive approach to staying current with the latest technologies and industry trends.</li>
-<li>Demonstrated architecture experience</li>
-</ul>
-<ul>
-<li><b>The position requires the candidate to work a 5-a day -week schedule in the office</b></li>
-<li><b>Shift Timing: EMEA Shift :01:00PM -10:00PM IST</b></li>
-</ul>
-<p><b>Additional Details:</b></p>
-<ul>
-<li>This position requires the candidate to be in Chennai, India</li>
-<li>Relocation assistance is available for this position</li>
-<li>Visa sponsorship is NOT available with this position</li>
-</ul>
-<p><b>Skills desired:</b></p>
-<p><b>Business Statistics:</b> Knowledge of the statistical tools, processes, and practices to describe business results in measurable scales; ability to use statistical tools and processes to assist in making business decisions. Level Working Knowledge:</p>
-<ul>
-<li>Explains the basic decision process associated with specific statistics.</li>
-<li>Works with basic statistical functions on a spreadsheet or a calculator.</li>
-<li>Explains reasons for common statistical errors, misinterpretations, and misrepresentations.</li>
-<li>Describes characteristics of sample size, normal distributions, and standard deviation.</li>
-<li>Generates and interprets basic statistical data.<b>Accuracy and Attention to Detail:</b> Understanding the necessity and value of accuracy; ability to complete tasks with high levels of precision.</li>
-</ul>
-<p>Level Extensive Experience:</p>
-<ul>
-<li>Evaluates and makes contributions to best practices.</li>
-<li>Processes large quantities of detailed information with high levels of accuracy.</li>
-<li>Productively balances speed and accuracy.</li>
-<li>Employs techniques for motivating personnel to meet or exceed accuracy goals.</li>
-<li>Implements a variety of cross-checking approaches and mechanisms.</li>
-<li>Demonstrates expertise in quality assurance tools, techniques, and standards.<b>Analytical Thinking:</b> Knowledge of techniques and tools that promote effective analysis; ability to determine the root cause of organizational problems and create alternative solutions that resolve these problems.</li>
-</ul>
-<p>Level Working Knowledge:</p>
-<ul>
-<li>Approaches a situation or problem by defining the problem or issue and determining its significance.</li>
-<li>Makes a systematic comparison of two or more alternative solutions.</li>
-<li>Uses flow charts, Pareto charts, fish diagrams, etc. to disclose meaningful data patterns.</li>
-<li>Identifies the major forces, events and people impacting and impacted by the situation at hand.</li>
-<li>Uses logic and intuition to make inferences about the meaning of the data and arrive at conclusions.<b>Machine Learning:</b> Knowledge of principles, technologies and algorithms of machine learning; ability to develop, implement and deliver related systems, products and services.</li>
-</ul>
-<p>Level Working Knowledge:</p>
-<ul>
-<li>Completes specific tasks and initiatives utilizing machine learning technologies, such as search engine optimization.</li>
-<li>Utilizes specific tools and techniques to process descriptive and inferential statistics.</li>
-<li>Applies specific computing languages and tools in machine learning, such as R and Python.</li>
-<li>Explores to use machine learning in one own areas to make business improvements.</li>
-<li>Conducts data mining and cleaning initiatives.<b>Programming Languages:</b>Knowledge of basic concepts and capabilities of programming; ability to use tools, techniques and platforms in order to write and modify programming languages.</li>
-</ul>
-<p>Level Working Knowledge:</p>
-<ul>
-<li>Participates in the implementation and support of specialized programming languages.</li>
-<li>Conducts basic reviews on writing a specific programming language within a specific platform.</li>
-<li>Assists with the design and development of specialized programming languages.</li>
-<li>Follows an organization's standards, policies and guidelines for structured programming specifications.</li>
-<li>Diagnoses and reports minor or routine programming language problems.<b>Query and Database Access Tools:</b>Knowledge of data management systems; ability to use, support and access facilities for searching, extracting and formatting data for further use.</li>
-</ul>
-<p>Level Working Knowledge:</p>
-<ul>
-<li>Defines, creates and tests simple queries by using associated command language in a specific environment.</li>
-<li>Applies appropriate query tools used to connect to the data warehouse.</li>
-<li>Obtains and analyzes query access path information and query results.</li>
-<li>Employs tested query statements to retrieve, insert, update and delete information.</li>
-<li>Works with advanced features and functions including sorting, filtering and making simple calculations.<b>Requirements Analysis:</b>Knowledge of tools, methods, and techniques of requirement analysis; ability to elicit, analyze and record required business functionality and non-functionality requirements to ensure the success of a system or software development project.</li>
-</ul>
-<p>Level Working Knowledge:</p>
-<ul>
-<li>Follows policies, practices and standards for determining functional and informational requirements.</li>
-<li>Confirms deliverables associated with requirements analysis.</li>
-<li>Communicates with customers and users to elicit and gather client requirements.</li>
-<li>Participates in the preparation of detailed documentation and requirements.</li>
-<li>Utilizes specific organizational methods, tools and techniques for requirements analysis.</li>
-</ul>
-<p><b>What you will get:</b></p>
-<ul>
-<li>Work Life Harmony</li>
-<li>Earned and medical leave.</li>
-<li>Relocation assistance</li>
-</ul>
-<p><b>Holistic Development</b></p>
-<ul>
-<li>Personal and professional development through Caterpillar ‘s employee resource groups across the globe</li>
-<li>Career developments opportunities with global prospects</li>
-</ul>
-<p><b>Health and Wellness</b></p>
-<ul>
-<li>Medical coverage -Medical, life and personal accident coverage</li>
-<li>Employee mental wellness assistance program</li>
-</ul>
-<p><b>Financial Wellness</b></p>
-<ul>
-<li>Employee investment plan</li>
-<li>Pay for performance -Annual incentive Bonus plan.</li>
-</ul>
-<p><b>Additional Information:</b></p>
-<p>Caterpillar is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status; however, as a global company, Caterpillar offers many job opportunities outside of the U.S. which can be found through our employment website at [www.caterpillar.com/careers](http://www.caterpillar.com/careers)</p>
-<p>Caterpillar is an Equal Opportunity Employer (EEO)</p>
-<p>EEO/AA Employer. All qualified individuals, including minorities, females, veterans and individuals with disabilities - are encouraged to apply.</p>
-<p><b>Posting Dates:</b></p>
-<p>Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b20314c6841a6a66dc2cd78]]></referencenumber>
-    <requisitionid><![CDATA[6b20314c6841a6a66dc2cd78]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b20314c6841a6a66dc2cd78?src=indeed]]></url>
-    <title><![CDATA[Accountant (A008)]]></title>
-    <date><![CDATA[2026-12-14T18:11:24.958Z]]></date>
-    <company><![CDATA[Caterpillar]]></company>
-    <city><![CDATA[Bangalore]]></city>
-    <state><![CDATA[Karnataka]]></state>
-    <country><![CDATA[IN]]></country>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Description</h3>
-<p><b>Your Impact Shapes the World at Caterpillar Inc</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Summary</h3>
-<p>We are seeking a skilled <b>Accountant to</b> join our Period<b>Tower</b> - <b>Analytics COE</b><b>-Global Finance Services Division.</b>The incumbent will Provides timely and accurate financial record keeping and reporting as directed by management.</p>
-<p>The preference for this role is to be based out of<b>Bangalore, Whitefield Office</b></p>
-<h3>What you will do</h3>
-<ul>
-<li>Maintaining financial records in accordance with GAAP and organizational standards.</li>
-<li>Creating reports on financial performance for internal and external use.</li>
-<li>Creating and utilizing automated tools for the updating, analyzing and reporting of consolidated financial results.</li>
-</ul>
-<p><b>What you will have</b></p>
-<ul>
-<li>Experience: Relevant 7 to 10year’s experience in the field.</li>
-<li>Candidates with accounting knowledge and qualification like CA, CPA, CMS, CIMA may be preferred. But not mandatory</li>
-<li><b>This position requires candidate to work a 5-day -a -week schedule in the office</b></li>
-<li>Domestic Relocation is available</li>
-<li><b>Shift Timing-01:00-10:00PM IST</b></li>
-<li>IC (Individual Contributor) role.</li>
-</ul>
-<p><b>Skills desired:</b></p>
-<p><b>Accuracy and Attention to Detail:</b>Understanding the necessity and value of accuracy; ability to complete tasks with high levels of precision. Level Working Knowledge:</p>
-<ul>
-<li>Accurately gauges the impact and cost of errors, omissions, and oversights.</li>
-<li>Utilizes specific approaches and tools for checking and cross-checking outputs.</li>
-<li>Processes limited amounts of detailed information with good accuracy.</li>
-<li>Learns from mistakes and applies lessons learned.</li>
-<li>Develops and uses checklists to ensure that information goes out error-free.</li>
-</ul>
-<p><b>Analytical Thinking:</b>Knowledge of techniques and tools that promote effective analysis; ability to determine the root cause of organizational problems and create alternative solutions that resolve these problems. Level Working Knowledge:</p>
-<ul>
-<li>Approaches a situation or problem by defining the problem or issue and determining its significance.</li>
-<li>Makes a systematic comparison of two or more alternative solutions.</li>
-<li>Uses flow charts, Pareto charts, fish diagrams, etc. to disclose meaningful data patterns.</li>
-<li>Identifies the major forces, events and people impacting and impacted by the situation at hand.</li>
-<li>Uses logic and intuition to make inferences about the meaning of the data and arrive at conclusions.</li>
-</ul>
-<p><b>Effective Communications:</b>Understanding of effective communication concepts, tools and techniques; ability to effectively transmit, receive, and accurately interpret ideas, information, and needs through the application of appropriate communication behaviors. Level Working Knowledge:</p>
-<ul>
-<li>Delivers helpful feedback that focuses on behaviors without offending the recipient.</li>
-<li>Listens to feedback without defensiveness and uses it for own communication effectiveness.</li>
-<li>Makes oral presentations and writes reports needed for own work.</li>
-<li>Avoids technical jargon when inappropriate.</li>
-<li>Looks for and considers non-verbal cues from individuals and groups.</li>
-</ul>
-<p><b>Managing Multiple Priorities:</b>Knowledge of effective self-management practices; ability to manage multiple concurrent objectives, projects, groups, or activities, making effective judgments as to prioritizing and time allocation. Level Working Knowledge:</p>
-<ul>
-<li>Recognizes changing demands and priorities; validates changes with management.</li>
-<li>Obtains information about how current assignments contribute to organizational goals.</li>
-<li>Completes current work according to assigned priorities.</li>
-<li>Responds to day-to-day operational priorities while still making progress on project work.</li>
-<li>Performs at least 2-3 concurrent activities without reducing productivity.</li>
-</ul>
-<p><b>What you will get:</b></p>
-<ul>
-<li>Work Life Harmony</li>
-<li>Earned and medical leave.</li>
-<li>Relocation assistance</li>
-</ul>
-<p><b>Holistic Development</b></p>
-<ul>
-<li>Personal and professional development through Caterpillar ‘s employee resource groups across the globe</li>
-<li>Career developments opportunities with global prospects</li>
-</ul>
-<p>Health and Wellness</p>
-<ul>
-<li>Medical coverage -Medical, life and personal accident coverage</li>
-<li>Employee mental wellness assistance program</li>
-</ul>
-<p><b>Financial Wellness</b></p>
-<ul>
-<li>Employee investment plan</li>
-<li>Pay for performance -Annual incentive Bonus plan.</li>
-</ul>
-<p><b>Additional Information:</b></p>
-<p>Caterpillar is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status; however, as a global company, Caterpillar offers many job opportunities outside of the U.S. which can be found through our employment website at [www.caterpillar.com/careers](http://www.caterpillar.com/careers)</p>
-<p>Caterpillar is an Equal Opportunity Employer (EEO)</p>
-<p>EEO/AA Employer. All qualified individuals, including minorities, females, veterans and individuals with disabilities - are encouraged to apply.</p>
-<p><b>Posting Dates:</b></p>
-<p>Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6b20314a4d60ce7933e283dc]]></referencenumber>
     <requisitionid><![CDATA[6b20314a4d60ce7933e283dc]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6b20314a4d60ce7933e283dc?src=indeed]]></url>
@@ -45935,113 +45523,6 @@
 <p><b>Posting Dates:</b></p>
 <p>December 14, 2026 - December 30, 2026 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b203140a1321cf8d8cfbe1e]]></referencenumber>
-    <requisitionid><![CDATA[6b203140a1321cf8d8cfbe1e]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b203140a1321cf8d8cfbe1e?src=indeed]]></url>
-    <title><![CDATA[Commercial Manager]]></title>
-    <date><![CDATA[2026-12-14T18:11:12.288Z]]></date>
-    <company><![CDATA[Caterpillar]]></company>
-    <city><![CDATA[Mumbai]]></city>
-    <state><![CDATA[Maharashtra]]></state>
-    <country><![CDATA[IN]]></country>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<p><b>Role Definition</b></p>
-<p>Lead development and execution of commercial strategy of assigned products and/or markets</p>
-<p><b>Key Responsibilities (Surface Mining</b>) Commercial Strategy &amp; Business Growth</p>
-<ul>
-<li>Lead commercial execution for mining equipment, technology, and service offerings across India for Surface Mining Business</li>
-<li>Develop growth strategies to improve STU, Revenue, OPACC, and Market Share (PINS) performance.</li>
-<li>Identify and pursue new business opportunities in State Owned Enterprises (SOE) and Private (PVT) segment.</li>
-<li>Drive strategic account management for State Owned Enterprises (SOE) and Private (PVT) customers.</li>
-</ul>
-<p>Customer &amp; Account Management</p>
-<ul>
-<li>Execute Cat Led and Customer back strategy</li>
-<li>Build executive-level customer relationships and align solutions to business outcomes.</li>
-<li>Lead major bids, tenders and complex commercial negotiations, documentations and process.</li>
-<li>Improve customer experience through structured account management practices.</li>
-</ul>
-<p>Solution Selling &amp; Expanded Offerings</p>
-<ul>
-<li>Grow adoption of Cat Finance, Heavy Rental, Customer Value Agreements and technology-enabled solutions.</li>
-<li>Develop outcome-based commercial proposals including productivity, lifecycle cost, and performance-based solutions.</li>
-<li>Expand opportunities across rental, technology, aftermarket, and value-added offerings.</li>
-</ul>
-<p>Commercial Governance &amp; Risk Management</p>
-<ul>
-<li>Establish commercial controls to maximize profitability, improving Price points and minimize risk.</li>
-<li>Lead pricing governance, SPAR/OTO approvals, discount management, and deal structuring.</li>
-<li>Drive payment collection discipline, contract compliance, and Operating Profit after Capital Charges (OPACC) protection.</li>
-<li>Support dealer commercial execution through clear risk and responsibility frameworks.</li>
-</ul>
-<p>Dealer Development &amp; Collaboration</p>
-<ul>
-<li>Partner with Gainwell and Gmmco leadership teams to improve dealer performance, price points, Market Share (PINS) and customer coverage.</li>
-<li>Drive commercial process improvements and dealer capability development.</li>
-<li>Support dealer's Differentiated Dealers Capabilities (DDC) and capability-building initiatives.</li>
-</ul>
-<p>Technology &amp; Digital Transformation</p>
-<ul>
-<li>Promote MineStar and digital solutions to improve customer productivity.</li>
-<li>Leverage data analytics, dashboards, Power BI, and digital tools to improve decision making and customer outcomes.</li>
-<li>Support deployment of technology solutions and customer performance monitoring systems.</li>
-</ul>
-<p>Team Leadership</p>
-<ul>
-<li>Develop high-performing commercial professionals through coaching, training, and succession planning.</li>
-<li>Build strong commercial, negotiation, value-selling, and account management capabilities.</li>
-<li>Foster a culture focused on safety, customer success, and business excellence.</li>
-</ul>
-<p><b>Critical Competencies</b></p>
-<ul>
-<li>Customer Focus</li>
-</ul>
-<ul>
-<li>Industry Knowledge (Mining)</li>
-</ul>
-<ul>
-<li>Strategic Account Management</li>
-</ul>
-<ul>
-<li>Commercial Acumen</li>
-</ul>
-<ul>
-<li>Decision Making &amp; Critical Thinking</li>
-</ul>
-<ul>
-<li>Negotiation</li>
-</ul>
-<ul>
-<li>Dealership Management</li>
-</ul>
-<ul>
-<li>Value Selling through Life Cycle Management</li>
-</ul>
-<ul>
-<li>Executive Communication</li>
-</ul>
-<ul>
-<li>Financial &amp; Risk Management</li>
-</ul>
-<p><b>Leadership &amp; Behaviour Expectations</b></p>
-<p>The successful candidate will demonstrate the following leadership behaviours:</p>
-<ul>
-<li>Customer First Mindset: Places customer success at the center of decision making, proactively identifying opportunities to improve customer outcomes, productivity, safety, and lifecycle value.</li>
-<li>Enterprise Collaboration: Builds strong partnerships across Caterpillar, dealers, customers, Product Groups, and global organizations to deliver integrated solutions.</li>
-<li>Inclusive Leadership: Creates an environment of trust, respect, and inclusion where diverse perspectives are valued and team members are empowered to contribute and grow.</li>
-<li>Accountability &amp; Ownership: Takes responsibility for commitments, follows through on actions, and drives timely execution while maintaining the highest ethical standards.</li>
-<li>Continuous Improvement Mindset: Seeks opportunities to improve processes, capabilities, customer experience, and business performance through innovation and learning.</li>
-<li>Talent Development: Invests in coaching, mentoring, and development of others to build a strong and sustainable leadership pipeline.</li>
-</ul>
-<p>Travel : Approx 50% of the time</p>
-<p><b>Posting Dates:</b></p>
-<p>December 14, 2026 - December 27, 2026 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
-    <jobtype><![CDATA[contract]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
@@ -55368,75 +54849,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6b199975910d77761636ed06]]></referencenumber>
-    <requisitionid><![CDATA[6b199975910d77761636ed06]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b199975910d77761636ed06?src=indeed]]></url>
-    <title><![CDATA[Technician III, Process]]></title>
-    <date><![CDATA[2026-12-09T18:09:57.170Z]]></date>
-    <company><![CDATA[CommScope]]></company>
-    <city><![CDATA[Verna, Goa, India]]></city>
-    <state><![CDATA[Goa]]></state>
-    <country><![CDATA[IN]]></country>
-    <description><![CDATA[<p>82983</p>
-<h3>Location</h3>
-<p>Verna, Goa, India</p>
-<h3>Job Title: Technician I/II, Process</h3>
-<p>In our 'always on' world, we believe it's essential to have a genuine connection with the work you do.</p>
-<p>We are looking out for a Process Technician to join our team in Goa!</p>
-<ul>
-<li>Collaborate with Team Leaders and Process Engineers to implement, sustain, and improve standard manufacturing processes.</li>
-<li>Monitor manufacturing processes to ensure consistent product quality, productivity, and compliance with operational requirements.</li>
-<li>Support daily production activities and provide technical assistance to resolve process-related issues.</li>
-<li>Analyse manufacturing data, identify process bottlenecks, and drive corrective actions to improve operational performance.</li>
-<li>Ensure production teams follow approved Bills of Materials (BOMs), engineering drawings, routings, work instructions, and quality standards.</li>
-<li>Investigate product failures and perform root cause analysis using structured problem-solving methodologies.</li>
-<li>Develop and implement corrective and preventive actions (CAPA) to eliminate recurring defects and improve process stability.</li>
-<li>Lead initiatives to improve First Pass Yield (FPY), reduce scrap, and enhance overall manufacturing efficiency.</li>
-<li>Participate in lean manufacturing and continuous improvement projects focused on quality, cost, and delivery performance.</li>
-<li>Troubleshoot manufacturing equipment, tooling, and fixture-related issues.</li>
-<li>Coordinate with maintenance teams to address critical machine breakdowns and minimize production downtime.</li>
-<li>Support the development or modification of tools, fixtures, equipment, and manufacturing methods to improve repeatability, reliability, and cost-effectiveness.</li>
-<li>Maintain effective communication with Team leaders, Process Engineers, Quality team, and supervisors.</li>
-<li>Escalate safety concerns, quality risks, process deviations, and disciplinary issues through the appropriate channels.</li>
-<li>Support shift operations and wiling to work across all <b>3</b> rotational shifts.</li>
-</ul>
-<h3>Qualification</h3>
-<ul>
-<li>Mechanical/Electrical/ETC</li>
-</ul>
-<h3>Required Experience</h3>
-<ul>
-<li>2 years &amp; above BE / B-Tech or Diploma with 3-4 years relevant experience.</li>
-</ul>
-<h3>You Will Excite Us If You Have</h3>
-<ul>
-<li>Experience in SolidWorks, AutoCAD</li>
-</ul>
-<ul>
-<li>Experience in SAP</li>
-</ul>
-<ul>
-<li>Ability to effectively interact with personnel of different levels and subject areas.</li>
-<li>Should have basic knowledge on how to read and understand the manufacturing drawings</li>
-</ul>
-<ul>
-<li>Recommended -Fiber cable and fiber termination knowledge</li>
-</ul>
-<ul>
-<li>Recommended-Knowledge of 7QC tools, FMEA and control plan</li>
-</ul>
-<h3>What Happens After You Apply</h3>
-<ul>
-<li>Learn how to prepare yourself for the next steps in our hiring process by visiting https://jobs.commscope.com/content/How-We-Hire/?locale=en_US</li>
-</ul>
-<h3>Why CommScope?</h3>
-<p>CommScope is on a quest to deliver connectivity that empowers how we live, work, and learn. Our employees push the boundaries of communications technology that enables groundbreaking discoveries like 5G, the Internet of Things, and gigabit speeds for everyone, everywhere. With our unmatched expertise in copper, fiber, and wireless infrastructure, our global clients rely on us to outperform today and be ready for the needs of tomorrow.</p>
-<p>If you want to grow your career alongside forward-thinking, hardworking, and caring people who strive to create what's next…..come connect to your future at CommScope.</p>
-<p>CommScope is an Equal Opportunity Employer (EEO), including people with disabilities and veterans. If you are seeking an accommodation for the application or interview process, please contact us to submit your request at talentacquisition@commscope.com.</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6b19985ae4ead3d61b32b059]]></referencenumber>
     <requisitionid><![CDATA[6b19985ae4ead3d61b32b059]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6b19985ae4ead3d61b32b059?src=indeed]]></url>
@@ -56255,63 +55667,6 @@
 <li>Strong communicator with the ability to coordinate across internal teams, contractors, and consultants in a fast-paced, multi-project environment.</li>
 </ul>
 <p><b>Join us to shape the future of Digital Infrastructure in Asia. Apply now!</b></p>]]></description>
-    <jobtype><![CDATA[contract]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b18650620e4d470905a23c3]]></referencenumber>
-    <requisitionid><![CDATA[6b18650620e4d470905a23c3]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b18650620e4d470905a23c3?src=indeed]]></url>
-    <title><![CDATA[Account Executive, Japan]]></title>
-    <date><![CDATA[2026-12-08T20:13:58.523Z]]></date>
-    <company><![CDATA[Digital Edge]]></company>
-    <city><![CDATA[Tokyo]]></city>
-    <state><![CDATA[Tokyo]]></state>
-    <country><![CDATA[JP]]></country>
-    <description><![CDATA[<h3>Who we are</h3>
-<p>Where performance meets sustainability, Digital Edge is a trusted and forward-looking data center platform company, established to transform digital infrastructure in Asia. Backed by Stonepeak, a leading alternative investment firm specializing in infrastructure and real assets, Digital Edge has in excess of US$1.6 billion in committed equity capital with investors including some of the world’s largest institutional investors and sovereign wealth funds.</p>
-<p>Digital Edge’s vision is to be the leading provider of sustainable, AI and hyperscale-centric digital infrastructure in Asia. Our mission is to build the foundation for the world’s digital future, helping organizations to grow sustainably and empowering populations they serve.</p>
-<p>Founded in 2020, the company has grown rapidly across multiple markets in the region, and currently provides data center and fiber services across Japan, South Korea, India, Indonesia, the Philippines, Thailand and China. The Company now owns and operates 31 data centers with over 1.4GW of secured IT power.</p>
-<p>This role is an exciting opportunity to join our fast-growing team as we further expand our footprint across Asia.</p>
-<p><b>Our values:</b></p>
-<ul>
-<li><b>Respect: We embrace diversity and collaboration.</b></li>
-</ul>
-<ul>
-<li><b>Innovation: We share ideas and solve problems.</b></li>
-</ul>
-<ul>
-<li><b>Strive: We are driven and determined.</b></li>
-</ul>
-<ul>
-<li><b>Excellence: We seek to deliver the best.</b></li>
-</ul>
-<ul>
-<li><b>Responsibility: We do what’s right for our people and the planet.</b></li>
-</ul>
-<p><b>What we need:</b></p>
-<p><b>What we need:</b></p>
-<p>Reporting to the Sales Director, this role is central to driving revenue growth and expanding our market presence in Japan. As an Account Executive, you will be responsible for building long-term client relationships, expanding sales pipelines, and aligning our cutting-edge data center solutions with the evolving business needs of enterprise clients. You will act as a strategic partner to our customers, ensuring their infrastructure requirements are met with excellence and innovation.</p>
-<p>This role will be based in Tokyo, Japan.</p>
-<h3>Key responsibilities</h3>
-<ul>
-<li><b>Strategic Sales &amp; Acquisition: </b>Identify and target high-value enterprise clients, delivering customized proposals that solve complex business pain points.</li>
-<li><b>Consultative Selling: </b>Conduct needs assessments and collaborate with Sales Engineering to provide tailored IDC and cloud infrastructure solutions.</li>
-<li><b>Pipeline &amp; Revenue Management:</b> Drive the full sales cycle to exceed revenue targets, maintaining rigorous SFDC hygiene for accurate forecasting.</li>
-<li><b>Commercial Negotiation: </b>Lead contract and pricing negotiations (SLAs/Pricing Models) to ensure win-win outcomes.</li>
-<li><b>Market Intelligence: </b>Monitor trends in DC and AI infrastructure to maintain a competitive market position.</li>
-<li><b>Cross-Functional Partnership: </b>Collaborate with Operations, Finance, and Global teams to optimize service delivery and portfolios.</li>
-<li><b>Compliance &amp; Safety: </b>Adhere to all corporate policies (OHS, InfoSec, Environment) and legal regulatory requirements.</li>
-</ul>
-<p><b>The successful candidate:</b></p>
-<p><b>Professional Experience: </b>5+ years of B2B sales experience (IDC, Cloud, or IT Infrastructure preferred).</p>
-<ul>
-<li><b>CRM Proficiency: </b>Expertise in managing sales activities via Salesforce (SFDC). We are looking for a candidate who has consistently placed SFDC at the center of their daily workflow to track progress, analyze performance, and drive disciplined sales execution.</li>
-<li><b>Proven Track Record: </b>Demonstrated success in exceeding quotas. An existing network in enterprise sectors is highly advantageous.</li>
-<li><b>Communication:</b> Fluent in Japanese and Advanced Business English for seamless high-level negotiations and global collaboration.</li>
-<li><b>Attributes: </b>A self-motivated, result-driven "team player" with a Grit mindset.</li>
-</ul>
-<p>Join us to shape the future of Digital Infrastructure in Asia. Apply now for a confidential career discussion.</p>]]></description>
     <jobtype><![CDATA[contract]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
@@ -60460,20 +59815,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6b16fc32e46dbaaf47ff981e]]></referencenumber>
-    <requisitionid><![CDATA[6b16fc32e46dbaaf47ff981e]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b16fc32e46dbaaf47ff981e?src=indeed]]></url>
-    <title><![CDATA[Data Center Technicians]]></title>
-    <date><![CDATA[2026-12-07T18:34:26.861Z]]></date>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<p>Datacenter Operations Complies with Data Center business unit policies, procedures, and deadlines with guidance from experienced technicians and/or direct-line management. Escalates issues related to compliance or operational assurance activities to direct-line management. Reviews Process Change Notifications (PCNs) and develops an understanding of the impact to work execution and awareness to changes within their area of work and/or the work of others. Asks questions when they do not have required information and may provide feedback on changes to processes to experienced technicians and/or direct-line management. Completes assigned tickets efficiently and in alignment with relevant Key Performance Indicators (KPIs) per task type with guidance from experienced technicians. Seeks guidance from more experienced technicians on challenging or complex tickets. Receives guidance and supervision to develop an understanding of standard processes and procedures for preparing, installing, performing diagnostics, troubleshooting, replacing, and/or decommissioning IT datacenter technology(ies) and equipment. Develops and acquires a fundamental understanding of the functions of, and interactions between cabling infrastructure, network, server, and storage equipment. Participates in daily safety briefings. Participates in regular cadence proactive safety observation reporting processes and systems. Working for extended periods under elevated levels of ambient noise, heat, and light due to necessary equipment and ventilation systems. Contributes to a positive and effective team environment by sharing information with other shifts or technician teams, contributing in regular team meetings, asking questions, and partnering with other shifts of technician teams to complete smooth transition and effective handover of ticketed work. Develops an understanding of cross-functional Data Center processes to support partnerships with internal and external stakeholders. Performs basic diagnostics and troubleshooting with guidance from experienced technicians and/or via standard procedures to identify the cause(s) of technical issues and replace faulty components in network, storage, or server equipment with zero-to-minimal customer and/or business disruption. Develops awareness of conditions, circumstances, and scenarios which may reflect significant customer or business impact within the Data Center environment. Develops an understanding of effective execution order strategy(ies) for assigned tasks with assistance from experienced technicians or direct-line management. Prepares, stages, sets up, and performs basic startups and shutdowns for hardware (e.g., racks, hard drives, switches) according to specific written instructions provided via checklists, guides, standard processes, emails, guidance from other technicians, and/or direction from management. Processes data-bearing devices (DBDs) for destruction or confirms any-and-all such devices (e.g. hard-drives, solid-state drives, flash cards, etc.) contained within network, storage, or server equipment has been identified for eradication or destruction with guidance. High School Diploma, GED, or equivalent and basic knowledge of computer hardware and components. Ability speak, write and understand fluent English These requirements include, but are not limited to the following specialized security screenings: 2+ years experience supporting IT equipment or related technology</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6b16fa030c1b98d02d2a032c]]></referencenumber>
     <requisitionid><![CDATA[6b16fa030c1b98d02d2a032c]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6b16fa030c1b98d02d2a032c?src=indeed]]></url>
@@ -61259,68 +60600,6 @@
 <p>For more information on Diversity, Inclusion &amp; Belonging at Optus, please visit https://www.optus.com.au/about/inclusion-diversity'</p>
 <h3>#LI-AN1</h3>]]></description>
     <jobtype><![CDATA[parttime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b14669f41534c3191607f31]]></referencenumber>
-    <requisitionid><![CDATA[6b14669f41534c3191607f31]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b14669f41534c3191607f31?src=indeed]]></url>
-    <title><![CDATA[Specialist, Fixed Voice Ops]]></title>
-    <date><![CDATA[2026-12-05T19:31:43.700Z]]></date>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<p><b><i>Singtel is where Technology meets Purpose.</b></i></p>
-<p><i>We're building an AI-first telco for the future—connecting people, businesses and communities through trusted networks, intelligent digital services and next-generation technology.</i></p>
-<p><i>From transforming everyday experiences in mobile, broadband, entertainment and lifestyle services to enabling enterprises with AI, 5G+, cloud, cybersecurity, data centres and digital platforms, we create the technology that powers how millions live, work and connect.</i></p>
-<p><i>At Singtel, your work creates real impact. You'll solve meaningful challenges, shape critical digital infrastructure and help build secure, resilient and AI-enabled solutions that serve businesses, digital ecosystems and communities across the globe.</i></p>
-<p><i>This is where BIG Possibilities become reality. Whether you're engineering intelligent networks, advancing sovereign AI cloud platforms, strengthening cybersecurity, designing seamless customer experiences or driving sustainable innovation, you'll be part of teams shaping the future of technology.</i></p>
-<p><i>Backed by decades of expertise and driven by a culture of continuous learning and innovation, Singtel offers the scale, opportunities and support to help you grow your career while making a difference where it matters most.</i></p>
-<h3>Be a Part of Something BIG!</h3>
-<p>As a Specialist, Fixed Voice Op, you will be responsible for managing C4 Core Network operations, including overseas partner connectivity, network changes, system security, incident response, regulatory support and operational coordination.</p>
-<h3>How You will Make An Impact</h3>
-<p>C4 Network Operations and Connectivity</p>
-<ul>
-<li>Manage C4 resource planning and new connections with overseas partners.</li>
-<li>Manage manual and automated changes to C4 routing and codes.</li>
-<li>Support NFVi / NSB CAB activities relating to C4 Core Network elements.</li>
-</ul>
-<p>System Security, Audit and Incident Response</p>
-<ul>
-<li>Support internal and external audit preparations and exercises for the system.</li>
-<li>Review, manage and implement system and security patches, as well as system updates.</li>
-<li>Respond to email and telephone alerts from ASOC regarding DDoS attacks on the C4 Singnet link on a 24×7 basis.</li>
-</ul>
-<p>Customer and Regulatory Support</p>
-<ul>
-<li>Address and resolve customer escalations effectively.</li>
-<li>Support SPF in preparing for special events, including drawer plans for emergency situations.</li>
-<li>Support SPF and IMDA in blocking calling numbers associated with spam or scam calls.</li>
-<li>Manage IMDA directives relating to scam prevention and testing.</li>
-</ul>
-<p>Operational Governance and Reporting</p>
-<ul>
-<li>Conduct monthly C4 Core Network meetings and track all TTs raised.</li>
-<li>Prepare quarterly QBR updates.</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Degree in Information Technology, Computer Science or a related computer discipline, or equivalent work experience in telecommunications, networking and Information Technology.</li>
-<li>Experience in telecommunications or networking (duration not specified).</li>
-<li>Knowledge of TCP/IP networking, including DNS and DHCP.</li>
-<li>Knowledge of SIP protocol.</li>
-<li>Knowledge of Linux.</li>
-<li>Good communication and teamwork skills.</li>
-<li>Knowledge of Linux scripting, Python programming, Pandas and web scraping.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>
-<h3>Take the leap with Singtel to shape what’s next and accelerate your growth.</h3>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
@@ -70859,44 +70138,6 @@
 <h3>follow us</h3>
 <p>Copyright © Trane Technologies plc. 2026 | Trane Technologies est un environnement diversifié et inclusif. Nous sommes un employeur garantissant l'égalité des chances et nous nous engageons à embaucher des anciens combattants protégés qualifiés et des personnes handicapées.</p>
 <p>cdc08f7edfa84c189f800d8411a60455</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b1060521572c810b464aba3]]></referencenumber>
-    <requisitionid><![CDATA[6b1060521572c810b464aba3]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b1060521572c810b464aba3?src=indeed]]></url>
-    <title><![CDATA[Service Technician à Seoul, Séoul, Corée, République de | Services chez Trane Technologies]]></title>
-    <date><![CDATA[2026-12-02T18:15:46.313Z]]></date>
-    <company><![CDATA[Trane Technologies]]></company>
-    <city><![CDATA[Seoul]]></city>
-    <state><![CDATA[Seoul]]></state>
-    <country><![CDATA[KR]]></country>
-    <description><![CDATA[<p>Service Technician à Seoul, Séoul, Corée, République de | Services chez Trane Technologies</p>
-<h3>Nous sommes désolés… le poste pour lequel vous essayez de postuler a été pourvu.</h3>
-<p>Veuillez continuer à parcourir nos postes vacants ou explorer les catégories ci-dessous :</p>
-<h3>Emplois nouveaux et ouverts</h3>
-<p>Chaque jour, nous publions et mettons à jour des offres d'emploi qui nous aident à lutter contre le changement climatique. Explorez les dernières opportunités dans ces domaines de carrière.</p>
-<p><b>Autre</b></p>
-<p><b>fabrication-et-chaîne-d'approvisionnement</b></p>
-<p><b>Finance</b></p>
-<p><b>gestion-de-projet</b></p>
-<p><b>gestion-des-produits</b></p>
-<p><b>ingénierie-et-technologie</b></p>
-<p><b>juridique</b></p>
-<p><b>Marketing et communications</b></p>
-<p><b>ressources-humaines</b></p>
-<p><b>Services d'assistance</b></p>
-<p><b>stratégie-et-excellence-opérationnelle</b></p>
-<p><b>ventes-et-service-aprèsvente</b></p>
-<h3>[Les employé(e)s actuel(le)s recherchent et postulent ici.](http://ttcareers.referrals.selectminds.com/?sso_oif=true)</h3>
-<p>--&gt;</p>
-<p>Paramètres des cookies du site de carrière</p>
-<p>Renseignements personnels</p>
-<p>170/175 Lakeview Drive, Airside Business Park, Swords, Co. Dublin, IRELAND</p>
-<h3>follow us</h3>
-<p>Copyright © Trane Technologies plc. 2026 | Trane Technologies est un environnement diversifié et inclusif. Nous sommes un employeur garantissant l'égalité des chances et nous nous engageons à embaucher des anciens combattants protégés qualifiés et des personnes handicapées.</p>
-<p>f6b717b298dc45c6bb02077a1e5bd5e5</p>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
@@ -84065,32 +83306,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6b09ceafaf4fb0321a1c9c44]]></referencenumber>
-    <requisitionid><![CDATA[6b09ceafaf4fb0321a1c9c44]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b09ceafaf4fb0321a1c9c44?src=indeed]]></url>
-    <title><![CDATA[Business Program Manager]]></title>
-    <date><![CDATA[2026-11-27T18:40:47.784Z]]></date>
-    <company><![CDATA[Google (Data Centers)]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<h3>About the job</h3>
-<p>A problem isn’t truly solved until it’s solved for all. That’s why Googlers build products that help create opportunities for everyone, whether down the street or across the globe. As a Program Manager at Google, you’ll lead complex, multi-disciplinary projects from start to finish — working with stakeholders to plan requirements, manage project schedules, identify risks, and communicate clearly with cross-functional partners across the company. Your projects will often span offices, time zones, and hemispheres. It's your job to coordinate the players and keep them up to date on progress and deadlines.</p>
-<p>As a Data Center Operations Business Program Manager, you will support facilities operations in Singapore and across the APAC region. In this role, you will oversee daily business operations, manage site budgets, guide procurement and supplier agreements, and direct non-critical infrastructure projects. By driving strategic initiatives, negotiating with partners, and leading cost-effective maintenance, you will ensure our data centers run safely and efficiently. You will work closely with site teams to manage vendor agreements, review financial performance, and maintain high operational standards. As a proactive problem solver, you will establish purchase orders, approve invoices, and hold contractors accountable to key performance goals. You will also develop AI skills and leverage innovative tools to enhance performance and drive operational excellence. You will help Google data centers maintain quality, delivery, and value.</p>
-<p>The Data Center team designs and operates some of the most sophisticated electrical and HVAC systems in the world. We are an upbeat, creative, team-oriented group of engineers committed to building and operating powerful data centers.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Prepare Statements of Work (SoW) for critical and non-critical facility operations agreements.</li>
-<li>Obtain facilities-related vendor price quotes, negotiating, preparing purchase orders, and reviewing/approving invoices.</li>
-<li>Manage facilities system operation and maintenance expenses, including forecasting and budgeting (OPEX and CAPEX).</li>
-<li>Work with support service vendors to resolve conflicts and issues under the direction of the facility manager.</li>
-<li>Act as the point of contact for small to medium projects as assigned by the facility manager.</li>
-</ul>
-<p>Information collected and processed as part of your Google Careers profile, and any job applications you choose to submit is subject to Google's [Applicant and Candidate Privacy Policy](./privacy-policy).</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6b09ceaf1ed1a9c8c96d03c0]]></referencenumber>
     <requisitionid><![CDATA[6b09ceaf1ed1a9c8c96d03c0]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6b09ceaf1ed1a9c8c96d03c0?src=indeed]]></url>
@@ -86927,32 +86142,6 @@
 <p>我们的销售团队，不仅是“业务开拓者”，更是SI的“形象大使”。团队掌握前沿数字化技术、产品知识、行业信息，并以过硬的业务能力、优质的客户服务树立了评价极高的业界口碑。同时不断升级的培训体系、健全的培养机制，能够使销售伙伴保持敏锐的市场洞察力，善于发现市场潜在机遇，在与客户的沟通中，深入了解客户需求，帮助客户发掘真正满足其需求的智能系统解决方案。</p>
 <p>西门子明确承诺企业的商业活动应着眼于未来，可持续发展是西门子业务不可或缺的组成部分。自2019年以来，我们已将自身运营中产生的碳排放量减少约46%，并设定2030年的二氧化碳减排目标为相比2019年减少90%。在中国，西门子入选了 “2022福布斯中国可持续发展工业企业TOP50” 。</p>
 <p>我们由不同背景、国籍、专业知识和思维方式的伙伴组成。在这里，你会获得信任和自由，尽情地发挥所长。在这里，你会找到同伴、导师和行业大咖，与你共同创造和成长。如果你拥有好奇心、突破力、创造力，寻找一个平等的发展机会并充分释放自己的潜能，加入我们，做你自己，和我们共创明日世界！探索更多发展可能。</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b087d513dbc19ebd2870345]]></referencenumber>
-    <requisitionid><![CDATA[6b087d513dbc19ebd2870345]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b087d513dbc19ebd2870345?src=indeed]]></url>
-    <title><![CDATA[Area Program Manager, EHS, Data Center Construction (Thai)]]></title>
-    <date><![CDATA[2026-11-26T18:41:21.318Z]]></date>
-    <company><![CDATA[Google (Data Centers)]]></company>
-    <city><![CDATA[Bangkok]]></city>
-    <state><![CDATA[Bangkok]]></state>
-    <country><![CDATA[TH]]></country>
-    <description><![CDATA[<h3>About the job</h3>
-<p>A problem isn’t truly solved until it’s solved for all. That’s why Googlers build products that help create opportunities for everyone, whether down the street or across the globe. As a Program Manager at Google, you’ll lead complex, multi-disciplinary projects from start to finish — working with stakeholders to plan requirements, manage project schedules, identify risks, and communicate clearly with cross-functional partners across the company. Your projects will often span offices, time zones, and hemispheres. It's your job to coordinate the players and keep them up to date on progress and deadlines.</p>
-<p>As an Environmental, Health, and Safety (EHS) Operations Program Manager, you will play a vital role in driving continuous improvement across Google's EHS operations in the APAC region. You will proactively identify, organize, and lead program activities and stakeholders to deliver impactful business, operational, and technical improvements. You will be responsible for scoping, phasing, and leading ambiguous cross-functional and cross-organizational challenges, ensuring alignment of stakeholders across various departments.</p>
-<p>The Data Center team designs and operates some of the most sophisticated electrical and HVAC systems in the world. We are an upbeat, creative, team-oriented group of engineers committed to building and operating powerful data centers.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Take ownership of the EHS programs for data center construction in Thailand and other areas in APAC.</li>
-<li>Work with developers and contractors to align the EHS values and expectations to deliver the projects. Ensure that Project Management Consultancy (PMC) and contractors provide quality services and issues are identified and corrected quickly.</li>
-<li>Be responsible for identifying and mitigating environmental and safety risks at construction sites, and transition from design to construction to operational activities.</li>
-<li>Conduct assessments of existing EHS programs to ensure alignment with the regional strategy, including analyzing business risks and identifying, describing, and estimating efficiencies to be gained through established programs.</li>
-<li>Lead the development and ownership of the EHS program for construction oversight and data collection up until operational/Facility Ready (FR) delivery.</li>
-</ul>
-<p>Information collected and processed as part of your Google Careers profile, and any job applications you choose to submit is subject to Google's [Applicant and Candidate Privacy Policy](./privacy-policy).</p>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
@@ -91217,60 +90406,6 @@
 <h3>加入西门子，一起共创明日世界！</h3>
 <p>西门子明确承诺企业的商业活动应着眼于未来，可持续发展是西门子业务不可或缺的组成部分。自2019年以来，我们已将自身运营中产生的碳排放量减少约46%，并设定2030年的二氧化碳减排目标为相比2019年减少90%。在中国，西门子入选了 “2022福布斯中国可持续发展工业企业TOP50” 。</p>
 <p>我们由不同背景、国籍、专业知识和思维方式的伙伴组成。在这里，你会获得信任和自由，尽情地发挥所长。在这里，你会找到同伴、导师和行业大咖，与你共同创造和成长。如果你拥有好奇心、突破力、创造力，寻找一个平等的发展机会并充分释放自己的潜能，加入我们，做你自己，和我们共创明日世界！探索更多发展可能。</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b072bca222ddf9dd5d6d7bb]]></referencenumber>
-    <requisitionid><![CDATA[6b072bca222ddf9dd5d6d7bb]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b072bca222ddf9dd5d6d7bb?src=indeed]]></url>
-    <title><![CDATA[Senior Software Engineer, Google Pay, Growth and Communications]]></title>
-    <date><![CDATA[2026-11-25T18:41:14.459Z]]></date>
-    <company><![CDATA[Google (Data Centers)]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<h3>About the job</h3>
-<p>Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.</p>
-<p>Our mission at Google Pay is to make digital finance simple, safe, and universally accessible.</p>
-<p>Operating at an unprecedented scale, our Singapore-based team is the engine behind the growth and communications (comms) platforms. Our Comms infrastructure powers the high-throughput messaging systems required to reliably engage hundreds of millions of users. Simultaneously, under Growth, we own high-volume user acquisition channels including our core referral and reward engines that drive massive-scale traffic and generate multi-million dollar business streams.</p>
-<p>In this role, you will lead the technical execution of growth initiatives to scale our user base. You will have true ownership of the full feature lifecycle, building solutions that span entirely from robust backend systems to seamless frontend UI components, leveraging agentic workflows and DevAI tools to accelerate delivery and productivity.</p>
-<p>Whether it is paying online with Autofill, using tap and pay in stores, or using the Google Pay app, the Payments team at Google is focused on making payments simple, seamless, and secure. In addition to consumer payment technologies, the Payments team also powers the money movement between Google and its consumers and businesses.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Take end-to-end ownership of feature design and deployment, operating seamlessly across the stack from backend infrastructure to frontend mobile and web ecosystems.</li>
-<li>Mentor junior engineers on reliable, scalable, and secure designs.</li>
-<li>Lead technical designs for robust backend services and data processing pipelines that support massive-scale growth experiments.</li>
-<li>Ensure long-term feature reliability by building comprehensive monitoring, alerting, and automated performance tracking.</li>
-<li>Contribute to engineering excellence by participating in design reviews, improving code quality, and leveraging DevAI and agentic coding workflows to accelerate end-to-end development.</li>
-</ul>
-<p>Information collected and processed as part of your Google Careers profile, and any job applications you choose to submit is subject to Google's [Applicant and Candidate Privacy Policy](./privacy-policy).</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6b072bc9a809f3dcbcd64d14]]></referencenumber>
-    <requisitionid><![CDATA[6b072bc9a809f3dcbcd64d14]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6b072bc9a809f3dcbcd64d14?src=indeed]]></url>
-    <title><![CDATA[Engineering Manager, Developer and Agent Experience, Android Velocity and Quality]]></title>
-    <date><![CDATA[2026-11-25T18:41:13.639Z]]></date>
-    <company><![CDATA[Google (Data Centers)]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<h3>About the job</h3>
-<p>Like Google's own ambitions, the work of a Software Engineer goes beyond just Search. Software Engineering Managers have not only the technical expertise to take on and provide technical leadership to major projects, but also manage a team of Engineers. You not only optimize your own code but make sure Engineers are able to optimize theirs. As a Software Engineering Manager you manage your project goals, contribute to product strategy and help develop your team. Teams work all across the company, in areas such as information retrieval, artificial intelligence, natural language processing, distributed computing, large-scale system design, networking, security, data compression, user interface design; the list goes on and is growing every day. Operating with scale and speed, our exceptional software engineers are just getting started -- and as a manager, you guide the way.</p>
-<p>With technical and leadership expertise, you manage engineers across multiple teams and locations, a large product budget and oversee the deployment of large-scale projects across multiple sites internationally.</p>
-<p>Android is Google’s mobile operating system powering more than 3 billion devices worldwide. Android is about bringing computing to everyone in the world. We believe computing is a super power for good, enabling access to information, economic opportunity, productivity, connectivity between friends and family and more. We think everyone in the world should have access to the best computing has to offer. We provide the platform for original equipment manufacturers (OEMs) and developers to build compelling computing devices (smartphones, tablets, TVs, wearables, etc) that run the best apps/services for everyone in the world.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Lead and grow a team of software engineers in our growing Developer and Agent Experience (DAX) Singapore site, setting clear technical direction, raising the bar on execution, and supporting career growth.</li>
-<li>Find, scope, and deliver work with Android engineering teams by understanding productivity bottlenecks, scoping high-leverage work, and partnering closely to land solutions.</li>
-<li>Shape DAX Singapore strategy by partnering with DAX and PDEIO leads across sites to build a strong engineering culture and coherent roadmap as the Singapore site scales.</li>
-<li>Measure outcomes rigorously by defining clear, honest metrics for velocity, efficiency, and quality impact with Android teams to guide pivots.</li>
-<li>Stay direct with agentic coding by prototyping, designing, and reviewing agent-driven engineering systems and workflows alongside the team.</li>
-</ul>
-<p>Information collected and processed as part of your Google Careers profile, and any job applications you choose to submit is subject to Google's [Applicant and Candidate Privacy Policy](./privacy-policy).</p>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
@@ -113355,119 +112490,6 @@
 </ul>
 <ul>
 <li>Kubernetes certifications (CKA, CKAD)</li>
-</ul>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6afcb886145227f2bab4c89f]]></referencenumber>
-    <requisitionid><![CDATA[6afcb886145227f2bab4c89f]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6afcb886145227f2bab4c89f?src=indeed]]></url>
-    <title><![CDATA[Associate Director, Product Engineering]]></title>
-    <date><![CDATA[2026-11-17T20:26:46.253Z]]></date>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<h3>Key Responsibilities</h3>
-<ul>
-<li>Lead and manage engineering teams through their team leads, providing direction, coaching, and performance oversight.</li>
-<li>Define and drive the technical vision, delivery approach, and engineering standards.</li>
-<li>Oversee the architecture, development, deployment, and support of platform components built using Java, Spring Boot, Kubernetes, Kafka, and modern single-page web application technologies.</li>
-<li>Ensure platform services are designed for scalability, reliability, maintainability, security, and operational excellence.</li>
-<li>Collaborate with product, operations, architecture, DevOps, security, and other stakeholder teams to align priorities and resolve dependencies.</li>
-<li>Guide teams in delivering platform capabilities that support AI workloads and enterprise use cases.</li>
-<li>Review technical designs, solution proposals, and implementation approaches to ensure quality and consistency.</li>
-<li>Establish and improve software engineering processes, including planning, code quality, release management, incident handling, and root cause analysis.</li>
-<li>Monitor delivery progress, manage risks and issues, and ensure project milestones are delivered on time.</li>
-<li>Support incident response and operational stability for platform services in production and lower environments.</li>
-<li>Drive continuous improvement across team productivity, code quality, system performance, and engineering maturity.</li>
-<li>Mentor engineers and team leads, helping build strong technical and leadership capability within the organization.</li>
-<li>Participate in resource planning, roadmap execution, and capability development as needed.</li>
-</ul>
-<p><b>Technical Scope</b></p>
-<ul>
-<li>Backend engineering using Java and Spring Boot</li>
-</ul>
-<ul>
-<li>Microservices and event-driven integration using Kafka</li>
-</ul>
-<ul>
-<li>Containerized deployment and orchestration using Kubernetes</li>
-</ul>
-<ul>
-<li>Platform and service integration for private cloud environments</li>
-</ul>
-<ul>
-<li>Support for AI workload enablement, including understanding of GPU infrastructure</li>
-</ul>
-<ul>
-<li>Frontend delivery using modern single-page web application technologies</li>
-</ul>
-<ul>
-<li>CI/CD, release governance, observability, and operational readiness for enterprise platform services</li>
-</ul>
-<h3>Required Qualifications</h3>
-<ul>
-<li>Extensive experience in software engineering and technical leadership.</li>
-<li>Proven track record of managing multiple engineering teams or large platform delivery efforts.</li>
-<li>Strong understanding of Java, Spring Boot, Kubernetes, and Kafka.</li>
-<li>Experience working with cloud-native or private cloud platforms.</li>
-<li>Strong understanding of AI platform workload requirements, including GPU infrastructure.</li>
-<li>Strong understanding of enterprise software delivery, release management, and operational support.</li>
-<li>Ability to balance strategic leadership with practical technical oversight.</li>
-<li>Excellent communication, stakeholder management, and decision-making skills.</li>
-<li>Ability to mentor team leads and guide cross-functional execution in a complex environment.</li>
-</ul>
-<h3>Preferred Qualifications</h3>
-<ul>
-<li>Experience supporting AI platform workloads or infrastructure for data-intensive systems.</li>
-<li>Familiarity with security, compliance, resiliency, and observability practices in enterprise environments.</li>
-<li>Experience working in matrixed organizations with multiple stakeholders and shared platform ownership.</li>
-</ul>
-<p><b>Core Competencies</b></p>
-<ul>
-<li>Leadership and team development</li>
-</ul>
-<ul>
-<li>Technical architecture and platform engineering</li>
-</ul>
-<ul>
-<li>Delivery ownership and execution discipline</li>
-</ul>
-<ul>
-<li>Stakeholder collaboration</li>
-</ul>
-<ul>
-<li>Problem solving and risk management</li>
-</ul>
-<ul>
-<li>Operational excellence</li>
-</ul>
-<ul>
-<li>Continuous improvement mindset</li>
-</ul>
-<p><b>Success Measures</b></p>
-<ul>
-<li>Reliable delivery of platform features and platform enhancements</li>
-</ul>
-<ul>
-<li>Stable operation of services in production and lower environments</li>
-</ul>
-<ul>
-<li>Strong engineering team performance and healthy team leadership</li>
-</ul>
-<ul>
-<li>Effective collaboration across product, DevOps, security, and operations</li>
-</ul>
-<ul>
-<li>Improvement in platform quality, scalability, and maintainability</li>
-</ul>
-<ul>
-<li>Successful enablement of AI workloads on the platform</li>
-</ul>
-<ul>
-<li>Timely delivery of project milestones</li>
 </ul>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
@@ -171884,104 +170906,6 @@
 <li>Exposure to infrastructure, manufacturing, construction, energy, logistics, or EPC sectors will be preferred.</li>
 </ul>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6adbc2efa7f3b0aac41f939d]]></referencenumber>
-    <requisitionid><![CDATA[6adbc2efa7f3b0aac41f939d]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6adbc2efa7f3b0aac41f939d?src=indeed]]></url>
-    <title><![CDATA[Senior Engineer, Project Delivery, Japan]]></title>
-    <date><![CDATA[2026-10-23T20:26:23.439Z]]></date>
-    <company><![CDATA[Digital Edge]]></company>
-    <city><![CDATA[Tokyo]]></city>
-    <state><![CDATA[Tokyo]]></state>
-    <country><![CDATA[JP]]></country>
-    <description><![CDATA[<h3>Who we are</h3>
-<p>Digital Edge is a trusted and forward-looking data center platform company, established to transform digital infrastructure in Asia. Backed by Stonepeak, a leading alternative investment firm specializing in infrastructure and real assets, Digital Edge has in excess of US$1 billion in committed capital.</p>
-<p>Our mission is to bridge the digital divide across Asia Pacific by building the sustainable digital ecosystems of the future. Through building and operating state-of-the-art, energy efficient data centers rich with connectivity options, we bring new colocation and interconnect options to the Asian market, making digital infrastructure deployment in the region easy, efficient and economical.</p>
-<p>Founded in 2020 the company has grown rapidly across multiple markets in the region and currently provides data center and fiber services across China, India, Indonesia, Japan, Korea, and the Philippines.</p>
-<p>This role is an exciting opportunity to join our fast-growing team as we further expand our footprint across Asia.</p>
-<p><b>Our values:</b></p>
-<ul>
-<li><b>Responsibility:</b> We take ownership of our actions and outcomes.</li>
-<li><b>Innovation:</b> We embrace change and create bold solutions.</li>
-<li><b>Strive:</b> We show grit, resilience and relentless drive.</li>
-<li><b>Excellence:</b> We pursue the highest standards in all we do.</li>
-<li><b>Respect:</b> We act with integrity and treat others with dignity.</li>
-</ul>
-<p><b>What we need:</b></p>
-<p>The <b>Senior Engineer Project Delivery </b>will support the <b>Associate</b> <b>Director, Construction Japan </b>in overseeing the successful planning, mobilization, execution, and handover of data centre projects in Japan</p>
-<p>This role is supporting country project teams to drive consistency, governance, execution excellence, and risk management across multiple projects and locations. The Manger will work closely with in-country delivery teams and platform functions including Design Delivery, Commercial, Procurement, Project Controls, EHS, QA/QC, and Testing &amp; Commissioning to ensure projects are delivered safely, on schedule, within budget, and in line with Digital Edge standards.</p>
-<h3>Key Responsibilities</h3>
-<p><b>Local </b><b>Construction Leadership</b></p>
-<ul>
-<li>Support the Associate Director, construction Japan in overseeing construction delivery across multiple projects in local portfolio.</li>
-<li>Act as a construction leader across assigned projects, ensuring alignment on execution strategy, governance, reporting, and delivery expectations.</li>
-<li>Drive in-country construction teams, consistency in project execution and decision-making.</li>
-<li>Report to Associate Director construction Japan where required for project, market, or stakeholder matters on time.</li>
-</ul>
-<p><b>Project Oversight &amp; Delivery Support</b></p>
-<ul>
-<li>Lead local project and construction from pre-construction through commissioning and handover.</li>
-<li>Collaborate with the internal teams, consultant team, GCs, subcontractors, and other specialists to ensure the projects are delivered as their defined scope and as per contract for suppliers.</li>
-<li>Maintain accountability for project performance across schedule, cost, quality, safety, and readiness-for-service milestones in detail.</li>
-<li>Identify key project risks, constraints, and delivery gaps early, and work with teams to implement mitigation and recovery actions.</li>
-<li>Establish resolution of major site, contractor, authority, and interface issues that may affect delivery outcomes.</li>
-<li>Ensure all project deliverables are stored correctly onto the designated project folders as per in-house process.</li>
-<li>This role may require extended travel and/or temporary on-site assignment at project locations depending on project requirements and construction phases</li>
-</ul>
-<p><b>Pre-Construction, Planning &amp; Mobilization</b></p>
-<ul>
-<li>Support project teams in construction planning, tender readiness, execution strategy, site mobilization planning, and overall delivery setup.</li>
-<li>Review construction methodologies, phasing plans, temporary works strategy, logistics, and site readiness to improve execution certainty.</li>
-<li>Ensure construction considerations are appropriately embedded into design, procurement, contracting, and project planning decisions.</li>
-<li>Schedule, Controls &amp; Execution Governance.</li>
-<li>Work with project teams and project controls to review master schedules, critical path items, recovery plans, and key dependencies.</li>
-<li>Support schedule governance through regular performance reviews, risk reviews, and escalation of key issues to leadership.</li>
-<li>Promote disciplined execution controls across progress reporting, change management, look-ahead planning, and milestone tracking.</li>
-</ul>
-<p><b>Contractor, Procurement &amp; Commercial Coordination</b></p>
-<ul>
-<li>Support country teams and platform functions in evaluating construction packaging, contracting approach, and procurement readiness.</li>
-<li>Provide construction input into procurement strategy, bid review, contractor selection, and execution planning.</li>
-<li>Work closely with Commercial and Procurement teams to ensure contractor and vendor strategies support project objectives and market conditions.</li>
-<li>Monitor contractor performance, commercial exposure, and execution risks from a construction delivery perspective.</li>
-<li>Ensure audit compliance of commercial &amp; contractual documentation in compliance with established governance.</li>
-<li>Construction Quality, Safety &amp; Standards</li>
-</ul>
-<ul>
-<li>Reinforce Digital Edge’s expectations on HSE, QA/QC, site governance, and construction best practice across all assigned projects.</li>
-<li>Ensure lessons learned, common standards, and repeatable processes are shared and applied across markets.</li>
-<li>Lead project teams in addressing key quality, safety, and workmanship issues, including high-risk construction activities and critical installations.</li>
-<li>Promote a culture of proactive issue resolution, accountability, and execution excellence.</li>
-</ul>
-<p><b>Testing, Commissioning &amp; Handover Support</b></p>
-<ul>
-<li>Coordinate closely with Testing &amp; Commissioning teams to ensure construction completion, system readiness, and interface management are well coordinated.</li>
-<li>Ensure alignment across civil, MEP, IT, vendor, and commissioning interfaces.</li>
-<li>Support project teams in driving timely completion of construction works to enable integrated testing, commissioning, and customer handover.</li>
-<li>Help ensure projects are delivered in line with technical requirements, contractual obligations, and RFS commitments.</li>
-<li>Coordinate and manage project close out processes.</li>
-</ul>
-<p><b>Team Development &amp; Stakeholder Management</b></p>
-<ul>
-<li>Help define roles, responsibilities, and resource needs across country delivery teams as project volume grows.</li>
-<li>Support to build strong working relationships with country leadership, platform stakeholders, contractors, consultants, JV partners, local authorities, and customers as needed.</li>
-</ul>
-<p><b>Candidate Profile:</b></p>
-<ul>
-<li>Bachelor’s degree in engineering, Construction Management, or a related discipline.</li>
-<li>Typically, 10+ years of experience delivering large-scale construction projects, preferably data centres, mission-critical facilities, industrial, or major infrastructure developments.</li>
-<li>Strong track record in construction delivery leadership across multiple projects, teams, or geographies.</li>
-<li>Strong understanding of project controls, construction planning, schedule recovery, contractor management, and execution governance.</li>
-<li>Familiarity with procurement and commercial interfaces relevant to major construction delivery.</li>
-<li>Strong knowledge of HSE, QA/QC, construction risk management, and testing / commissioning interfaces.</li>
-<li>Experience working in complex stakeholder environments, including platform teams, local delivery teams, consultants, contractors, and external partners.</li>
-<li>Strong communication, leadership, and problem-solving capability.</li>
-<li>PMP or equivalent project management credential is advantageous.</li>
-<li>Business-level Japanese, including technical terminology, together with a good command of English</li>
-</ul>]]></description>
-    <jobtype><![CDATA[contract]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
@@ -260963,87 +259887,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6aa9a08f7cf91f19d4a30eb4]]></referencenumber>
-    <requisitionid><![CDATA[6aa9a08f7cf91f19d4a30eb4]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6aa9a08f7cf91f19d4a30eb4?src=indeed]]></url>
-    <title><![CDATA[Technical Promoter]]></title>
-    <date><![CDATA[2026-09-15T19:46:23.485Z]]></date>
-    <company><![CDATA[Siemens]]></company>
-    <city><![CDATA[Hanoi]]></city>
-    <state><![CDATA[Hanoi]]></state>
-    <country><![CDATA[VN]]></country>
-    <description><![CDATA[<p>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.</p>
-<p><b>Position Headline:</b></p>
-<p>The Technical Promoter will be responsible for driving the growth of Siemens’ Busway System business in Vietnam and expanding into ASEAN and beyond markets focusing on Data center and Semiconductor. This role focuses on strategic business development, project acquisition, stakeholder engagement, and strengthening Siemens' position in the power transmission and distribution segment.</p>
-<p><b>You’ll create impact by:</b> <b>1. Market Development &amp; Strategy</b></p>
-<ul>
-<li>Develop and implement strategic business development plans for Siemens Busway in Vietnam and selected ASEAN countries.</li>
-<li>Identify new business opportunities across target segments: data centers, semiconductors</li>
-<li>Establish and maintain relationships with key stakeholders: consultants, EPC contractors, M&amp;E firms, developers, and partners</li>
-<li>Monitor market trends, customer demands, and competitive landscape to inform strategic direction.</li>
-<li>Monitor and manage sales performance, sales pipeline, and business forecasts.</li>
-<li>Support marketing initiatives and business development activities to drive business growth.</li>
-<li>Capture and translate market and customer requirements into inputs for Product Lifecycle Management (PLM).<i>*</i>*</li>
-</ul>
-<p><b>2. Sales Enablement &amp; Revenue Growth</b></p>
-<ul>
-<li>Support the local and regional sales teams in bidding, commercial negotiation, and project closing.</li>
-<li>Drive business growth by securing key projects and building a strong sales pipeline.</li>
-<li>Collaborate with channel partners and distribution networks to optimize market penetration.<i>*</i>*</li>
-</ul>
-<p><b>3. Project &amp; Technical Support</b></p>
-<ul>
-<li>Provide pre-sales technical support to consultants and clients during the design and specification stages.</li>
-<li>Coordinate with internal teams (engineering, project management, logistics) to ensure successful execution of secured projects.</li>
-<li>Ensure Siemens Busway solutions are properly positioned in project specifications and tender documents.<i>*</i>*</li>
-</ul>
-<p><b>4. Marketing &amp; Brand Positioning</b></p>
-<ul>
-<li>Work with the PLM team in Germany to prepare promotional materials, technical brochures, and customer-facing content tailored to the ASEAN region.</li>
-<li>Represent Siemens at industry events, conferences, and seminars to enhance product visibility and thought leadership.</li>
-<li>Support training programs and workshops for consultants, contractors, and sales partners.<i>*</i>*</li>
-</ul>
-<p><b>5. Regional Collaboration</b></p>
-<ul>
-<li>Act as a liaison between Siemens Busway Factory Vietnam and regional teams to ensure knowledge sharing and alignment with ASEAN strategies.</li>
-<li>Provide regular business reports, market intelligence, and strategic recommendations to management.<i>*</i>*</li>
-</ul>
-<p><b>Your defining qualities:</b> <b>Education &amp; Experience</b></p>
-<ul>
-<li>Bachelor’s degree in Electrical Engineering, Mechanical Engineering, Business, or a related field.</li>
-<li>Minimum 5 years of experience in B2B sales or business development in electrical distribution or power systems.</li>
-<li>Prior experience in Busway systems, Switchgear, or Low/Medium Voltage products is a strong advantage.</li>
-<li>Experience working within a multinational company or regional role in ASEAN is preferred.<i>*</i>*</li>
-</ul>
-<p><b>Skills &amp; Competencies</b></p>
-<ul>
-<li>Deep understanding of electrical distribution systems and the construction project lifecycle.</li>
-<li>Strong business acumen, analytical thinking, and solution-oriented mindset.</li>
-<li>Excellent interpersonal, presentation, and negotiation skills.</li>
-<li>Fluent in English (required); proficiency in other ASEAN languages is a plus.</li>
-<li>Willingness to travel domestically and internationally as needed.<i>*</i>*</li>
-</ul>
-<p><b>In return, we offer you:</b></p>
-<ul>
-<li>Attractive compensation and benefits</li>
-<li>Flexible working arrangement</li>
-<li>Values-driven work culture with inclusive workplace policies and practices that prioritize diversity and inclusion</li>
-<li>Endless possibilities and opportunities for progression and learning</li>
-</ul>
-<p><b>Recruitment Process:</b></p>
-<ul>
-<li>CV Screening</li>
-<li>A session with our recruiter to understand your motivation &amp; your past experiences</li>
-<li>1-3 Business Interviews</li>
-<li>Offer Stage</li>
-<li>Medical test</li>
-</ul>
-<p><b>Transform The Everyday with Us!</b></p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better everyday with us.</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6aa99f7699bf8d7d6f9e13c5]]></referencenumber>
     <requisitionid><![CDATA[6aa99f7699bf8d7d6f9e13c5]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6aa99f7699bf8d7d6f9e13c5?src=indeed]]></url>
@@ -304635,74 +303478,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6aa3bfcb8d080e64214524b3]]></referencenumber>
-    <requisitionid><![CDATA[6aa3bfcb8d080e64214524b3]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6aa3bfcb8d080e64214524b3?src=indeed]]></url>
-    <title><![CDATA[Superintendent, HSSEQ]]></title>
-    <date><![CDATA[2026-09-11T08:46:03.258Z]]></date>
-    <company><![CDATA[K2 Strategic (K2 Data Centres)]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<h3>Job Summary</h3>
-<p>To provide proactive HSSEQ leadership and operational assurance for a defined segment of the marine fleet. The Superintendent acts as the critical link between the Head HSSEQ and vessel-level HSSEQ Managers, ensuring consistent implementation of the Integrated Management System (IMS) across all assigned vessels, driving performance improvement, and ensuring full compliance with ISM, ISPS, MLC, MARPOL, ISO 45001, 14001, and 9001.</p>
-<h3>Key Responsibilities</h3>
-<p>Strategic &amp; Operational Oversight (Segment Level)</p>
-<ul>
-<li>Segment Performance Ownership: Accountable for all HSSEQ KPIs (TRIR, LTIF, near-miss reporting rate, audit closure rates, environmental incidents) across assigned fleet segment.</li>
-<li>Risk Profiling: Maintain a live risk register for the segment (geographic, operational, asset-specific) – e.g., heavy weather routes, piracy-prone areas, client-specific HSSE requirements.</li>
-<li>Fleet Assurance Schedule: Plan and execute a rolling program of announced and unannounced vessel visits, safety inspections, ISM internal audits, and ISPS security assessments (minimum 1 visit per vessel per 6 months).</li>
-</ul>
-<p>Management of Offshore HSSEQ Managers &amp; Vessel Leadership</p>
-<ul>
-<li>Direct Support &amp; Coaching: Provide technical guidance and performance feedback to Offshore HSSEQ PIC and Masters regarding incident investigation, PTW audits, safety culture interventions, and client HSSE interface.</li>
-<li>Competency Assurance: Verify that all offshore HSSEQ PIC and vessel safety officers meet segment-specific competency requirements (e.g., DP familiarization, heavy-lift, anchor handling safety).</li>
-<li>Succession Planning: Identify high-potential offshore HSSE talent for promotion within the segment.</li>
-</ul>
-<p>Incident Management &amp; Investigation (Segment Level)</p>
-<ul>
-<li>Lead or escalate high-potential (HiPo) incidents, LTI, and major environmental breaches across the segment, ensuring consistent use of investigation methodology (e,g. TapRooT / 5-Why).</li>
-<li>Review all incident reports from vessels before submission to the Head HSSEQ – ensure root causes and systemic corrective actions are identified.</li>
-<li>Track corrective action closure rates across the segment and escalate overdue actions.</li>
-</ul>
-<p>Client &amp; Third-Party Interface (Segment-Specific)</p>
-<ul>
-<li>Act as the primary HSSEQ point of contact for client HSSE teams within the segment (e.g., major oil companies, NOCs).</li>
-<li>Lead client pre-qualification and tender responses for HSSE sections – present segment performance data during client audits.</li>
-<li>Coordinate joint safety campaigns and client-led verification visits on assigned vessels</li>
-</ul>
-<p>Compliance &amp; Assurance (ISM / ISPS / MLC)</p>
-<ul>
-<li>Serve as alternate or designated DPA (Designated Person Ashore) for vessels within the segment (if qualified under ISM Code).</li>
-<li>Monitor certificate validity (Class, Flag, Oil Major COCs, DOC extension) and advise vessels on upcoming surveys.</li>
-<li>Oversee external audit readiness (Flag state, Class, Oil Major, ISO) – pre-audit vessels and debrief findings.</li>
-</ul>
-<p>Environmental &amp; Quality Performance</p>
-<ul>
-<li>Monitor segment-level environmental metrics – carbon intensity (CII), oil-in-water exceedances, garbage segregation deviations, NOx/SOx compliance.</li>
-<li>Drive ISO 14001 segment objectives (e.g., reduction in single-use plastics, improved fuel efficiency measures).</li>
-<li>Review customer satisfaction feedback (quality angle) and identify systemic non-conformities across the segment.</li>
-</ul>
-<p>REPORTING &amp; ANALYTICS (Segment Dashboard)</p>
-<ul>
-<li>Weekly: Highlight report to Head HSSEQ – significant incidents, outstanding audits, permit deviations.</li>
-<li>Monthly: Segment HSSEQ Dashboard (leading/lagging, trend analysis, vessel ranking by safety observation rate).</li>
-<li>Quarterly: Segment Management Review input – resource gaps, training needs, risk profile changes.</li>
-<li>Ad Hoc: Root cause analysis summaries for any Tier 1 or Tier 2 process safety events (per IOGP).</li>
-</ul>
-<h3><b>Key Requirements</b></h3>
-<ul>
-<li>A degree in Nautical Studies, Engineering or any relevant degree.</li>
-<li>COC Class 1 Master/Engineer</li>
-</ul>
-<ul>
-<li>Candidates should ideally have at least 10 years of experience in operations or HSE &amp; Quality</li>
-</ul>
-<h3>Certifications</h3>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6aa3bf8b31182c2a061563f9]]></referencenumber>
     <requisitionid><![CDATA[6aa3bf8b31182c2a061563f9]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6aa3bf8b31182c2a061563f9?src=indeed]]></url>
@@ -321401,54 +320176,6 @@
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
-    <referencenumber><![CDATA[6aa1bfbbaf14884b508782b7]]></referencenumber>
-    <requisitionid><![CDATA[6aa1bfbbaf14884b508782b7]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6aa1bfbbaf14884b508782b7?src=indeed]]></url>
-    <title><![CDATA[Network Development Manager, Network Investments]]></title>
-    <date><![CDATA[2026-09-09T20:21:15.543Z]]></date>
-    <company><![CDATA[Meta]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<p>To support the fast growing user community and the introduction of new and innovative products and services, we are continually expanding our backbone network infrastructure around the globe. We are looking for a Network Development Manager to join our APAC network infrastructure group to support our growing network footprint needs. You will lead network investments through subsea cable investments, capacity and dark fiber leases and acquisitions, network infrastructure development, and construction, . Demonstrated subsea cable experience will be essential. You will — often working with partners and vendors — develop and implement strategies to provide Meta with competitive economics, flexibility and scalability, reliable delivery and high availability as well as optimized operation and maintenance arrangements.</p>
-<p>If you are passionate about network infrastructure and building and expanding global network infrastructure, please send your resume for consideration for this role.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Develop supply strategies, including joint build efforts with partner organizations with similar connectivity needs</li>
-<li>Manages a portfolio of subsea systems and fiber infrastructure suppliers globally, but with a focus on the APAC regions</li>
-<li>Identifies suppliers, negotiates commercial terms, and works with the engineering and legal departments to negotiate and execute supplier contracts</li>
-<li>Project Management: Drive end-to-end execution of complex infrastructure projects across cross-functional stakeholders</li>
-<li>Manages and develops partner relationships across a diverse range of countries</li>
-<li>Oversees the performance and management of contracts through the full lifecycle, tracking and ensuring supplier compliance with the terms and conditions of the contract, processing of supplier invoices, creation of contract variances and renegotiation as needed</li>
-<li>Understands the subsea and telecom wholesale markets' technological and commercial developments and positions Meta in the right place</li>
-<li>Represents the Meta network team in conferences and trade shows</li>
-<li>Maintains a deep familiarity with other major market players and competitive dynamics on both the supply and demand side; keeps track of price trends in the market to ensure the competitive commercial terms for Meta</li>
-<li>Collaborates with cross-functional teams to develop network requirements and acquisition strategies and generates clear and objective investment analysis and recommendations for investment approvals</li>
-<li>Works closely with finance and planning teams to develop budgets, forecasts, and long-range investment plans, and with Accounting and Accounts Payable for accurate processing of supplier invoices and compliance with accounting guidelines</li>
-<li>Accommodate pre-planned travel as required for the role</li>
-</ul>
-<h3>Minimum Qualifications</h3>
-<ul>
-<li>BA/BSc or equivalent in a technical or business-related field with 8+ years of relevant experience</li>
-<li>Experience in subsea cables, fiber infrastructure, and carrier market players, and familiarity with evolving commercial trends</li>
-</ul>
-<h3>Preferred Qualifications</h3>
-<ul>
-<li>Experience adhering to and implementing responsible, ethical AI practices (e.g., risk assessment, bias mitigation, quality and accuracy reviews)</li>
-<li>Financial or data modeling experience and the ability to quantitatively analyze and present findings</li>
-<li>Project management experience, including coordinating procurement, construction, and operational teams across multiple workstreams including for procurement, construction and operational teams</li>
-<li>Demonstrated ability to integrate AI tools to optimize/redesign workflows and drive measurable impact (e.g., efficiency gains, quality improvements)</li>
-<li>Demonstrated ongoing AI skill development (e.g., prompt/context engineering, agent orchestration) and staying current with emerging AI technologies</li>
-<li>Demonstrates a proven track record of major deal execution and understanding of subsea cables (preferably) and/or terrestrial fiber infrastructure</li>
-<li>Experience communicating investment analyses and recommendations to cross-functional stakeholders and external partners, including relationship building and collaboration across diverse teams</li>
-<li>Familiarity with network automation frameworks and data-driven capacity modeling tools used to support large-scale infrastructure investment decisions</li>
-<li>Proven experience with major business development projects and managing joint investments with partners across multiple regions</li>
-</ul>
-<p>Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect. Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the rules of physics.</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
     <referencenumber><![CDATA[6aa1b935f562abcebd452962]]></referencenumber>
     <requisitionid><![CDATA[6aa1b935f562abcebd452962]]></requisitionid>
     <url><![CDATA[https://dcjobs.asia/job/6aa1b935f562abcebd452962?src=indeed]]></url>
@@ -323825,53 +322552,6 @@
 <p>We strive to provide a safe working environment for each member of our diverse team and commit to continuously develop our ways of working on this journey. From our Innovate Reconciliation Action Plan to our diverse cultural celebrations, LGBTQIA+ education and support to our gender equity initiatives, we strive to make our workplace an inclusive environment where every individual feels empowered and heard. You can learn more about Siemens’ commitment to diversity and sustainability in Australia and New Zealand here.</p>
 <p>If you require any reasonable accommodations or adjustments during the recruitment process, please let us know.</p>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6aa1370f409c3bd2fd55e782]]></referencenumber>
-    <requisitionid><![CDATA[6aa1370f409c3bd2fd55e782]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6aa1370f409c3bd2fd55e782?src=indeed]]></url>
-    <title><![CDATA[Fire Safety Sales Specialist]]></title>
-    <date><![CDATA[2026-09-09T10:38:07.615Z]]></date>
-    <company><![CDATA[Siemens]]></company>
-    <city><![CDATA[Bangkok]]></city>
-    <state><![CDATA[Bangkok]]></state>
-    <country><![CDATA[TH]]></country>
-    <description><![CDATA[<p><b>Fire Safety Sales Specialist</b></p>
-<p>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.</p>
-<p><b>You’ll make a difference by:</b></p>
-<ul>
-<li><b>Drive Fire Safety Sales:</b> Lead sales efforts for fire safety systems in greenfield and brownfield projects. Engage contractors and consultants to deliver local code-compliant, innovative fire protection solutions tailored to customer needs.</li>
-<li><b>Maximize Fire Safety Market Potential</b>: Identify high-potential segments (e.g., data centers, buildings, industrial) and position Siemens as a trusted provider of innovative fire safety solutions.</li>
-<li><b>Deliver Sales &amp; Profit Growth</b>: Achieve business targets through strategic, value-based selling of fire safety systems- focusing on high-margin, compliant, and future-ready offerings.</li>
-<li><b>Build Trusted Client Relationships</b>: Establish long-term relationships by delivering reliable fire safety solutions and acting as a consultative advisor on compliance and risk mitigation.</li>
-<li><b>Support for Successful Project Delivery</b> : Work with partners to ensure seamless project delivery of fire safety solutions to end-customers.</li>
-<li><b>Drive Digital Fire Safety Innovation</b>: Advocate for smart fire safety technologies—remote diagnostics, IoT-enabled systems—supporting fire safety compliance with international and local standard, and sustainability goals.</li>
-</ul>
-<p><b>Your Defining Qualities:</b></p>
-<ul>
-<li><b>Proven Fire Protection Sales Experience</b> with 3-5 years of experience selling fire alarm systems, fire suppression systems, or related life safety solutions within the building technologies, MEP, construction, or fire protection industries.</li>
-<li><b>Strong Technical Knowledge of fire detection technologies,</b> fire alarm systems, smoke detection, gaseous suppression, water-based suppression, and integrated fire safety solutions.</li>
-<li><b>Consultative Selling Skills</b> with the ability to understand customer needs and translate technical requirements into effective business and risk management solutions.</li>
-<li><b>Strong Commercial Acumen</b> demonstrated through experience in project sales, business development, tender management, contract negotiation, and achieving sales objectives.</li>
-<li><b>Collaborative and Customer-Focused Mindset</b> with a proactive, results-oriented approach and the ability to work effectively across cross-functional teams to deliver customer success.</li>
-</ul>
-<p><b>This is what happens after you apply:</b></p>
-<ul>
-<li>CV Screening</li>
-</ul>
-<ul>
-<li>Talk with our recruiter to get to know your motivation &amp; your experience</li>
-</ul>
-<ul>
-<li>1-3 Business Interviews</li>
-</ul>
-<ul>
-<li>Offer</li>
-</ul>
-<p><b>Transform the everyday with us.</b></p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>]]></description>
-    <jobtype><![CDATA[contract]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
   <job>
@@ -328538,62 +327218,6 @@
 <p>Don't meet all the requirements? Please still apply if you think you are the right person for the position. We are always keen to speak to people who connect with our mission and values.</p>
 <p>Vantage is an Equal Opportunity Employer.</p>
 <p>Vantage does not accept unsolicited resumes from search firm agencies. Fees will not be paid in the event a candidate submitted by a recruiter without an agreement in place is hired; such resumes will be deemed the sole property of Vantage.</p>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6aa0b117e51d03a85eb40e43]]></referencenumber>
-    <requisitionid><![CDATA[6aa0b117e51d03a85eb40e43]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6aa0b117e51d03a85eb40e43?src=indeed]]></url>
-    <title><![CDATA[Operations Governance Manager]]></title>
-    <date><![CDATA[2026-09-09T01:06:31.372Z]]></date>
-    <company><![CDATA[AirTrunk]]></company>
-    <city><![CDATA[Mumbai]]></city>
-    <state><![CDATA[Maharashtra]]></state>
-    <country><![CDATA[IN]]></country>
-    <description><![CDATA[<p>Want to be a part of Asia Pacific &amp; Middle East's (APME) largest, most innovative, and rapidly growing data centre company?</p>
-<p>AirTrunk is a hyperscale data centre company with a powerful purpose - to scale and sustain the relentless growth of the region’s digital future. We do this by continuously redefining and delivering the digital infrastructure that meet the needs of our customers - the world’s most transformational companies. And we’re doing so sustainably, for today and tomorrow.</p>
-<p>Having opened Australia’s first and largest hyperscale data centres in 2017, we set our eyes on rapid expansion and now operate a platform of hyperscale data centres across the APME region. With backing from our investors, including Blackstone, this is just the beginning…</p>
-<p>Come join the A-Team at AirTrunk, where the cloud meets the ground.</p>
-<p><b>A Snapshot</b></p>
-<p>As Operations Governance Manager, you will report to the Director of Operations Governance and work closely with various teams and leadership across the Asia Pacific region, making your mark in a number of ways:</p>
-<ul>
-<li>You will work closely with key business teams to drive, structure, and deliver key data centre operational excellence, governance and compliance initiatives across the APJ region.</li>
-<li>You will advise on and shape data centre operational excellence and assurance throughout AirTrunk, including the initiation and delivery of new build sites, ensuring compliance from a risk management perspective to enable the rapid expansion of AirTrunk data centre developments across APJ.</li>
-<li>You will be able to hone new skills and expertise in related workstreams as required, including risk management, business continuity, and emergency response, developing an in-depth knowledge of AirTrunk’s operations and providing strategic operational initiatives.</li>
-</ul>
-<p><b>Duties and Responsibilities</b></p>
-<ul>
-<li>Management of data centre operational excellence, governance and controls.</li>
-<li>Support the development and implementation of consistent operational practices across regions and sites.</li>
-<li>Identify opportunities to improve operational processes, procedures, controls and supporting tools.</li>
-<li>Monitor recurring findings and trends to determine whether broader organisational improvements are required.</li>
-<li>Assist and support assurance activities for all operating sites including; external, internal, client, certification and insurer assurance.</li>
-<li>Management of DC sites’ assurance, measuring and monitoring adherence to operational process and procedures.  Give feedback to sites on common shortcomings and risk consequence.</li>
-<li>Coordinate and undertake Severity 1 drills for DC sites, following up on identified lessons learnt and improvements.</li>
-<li>Lead or support improvement initiatives arising from assurance findings, incidents, drills, controlled self-assessments and lessons learned.</li>
-<li>Monitor and support site teams in the delivery of their Business Continuity, Emergency response and any other required resiliency planning.</li>
-<li>Monitor nominated document owners and managers, in timely review and update of their business unit relevant documentation and keep the Governance owned frameworks and policies up to date for review in consultation with stakeholders.</li>
-<li>Support Operations teams in identifying and understanding relevant regulatory, statutory, certification and internal compliance obligations.</li>
-<li>Work with relevant subject matter experts to assess changes in regulatory or compliance requirements that may impact Data Centre Operations.</li>
-<li>Assessment and tracking of DC sites operational risk, working with site teams to effectively manage, control and/or mitigate these risks.</li>
-</ul>
-<h3>Requirements</h3>
-<ul>
-<li>Relevant tertiary qualification or equivalent professional experience in operations, engineering, risk, compliance, governance, quality or a related discipline.</li>
-<li>Demonstrated experience in operational governance, assurance, compliance, risk management or operational excellence.</li>
-<li>Experience working within a critical infrastructure, data centre, engineering, utilities, facilities management or similarly high-reliability operational environment.</li>
-<li>Strong understanding of operational risk and control principles.</li>
-<li>Demonstrated ability to analyse complex operational issues and identify systemic risks and improvement opportunities.</li>
-<li>Ability to travel regularly across operational sites within the APAC region.</li>
-<li>Excellent stakeholder management skills, attention to detail, and the ability to create and direct cross-functional group forums for managing risks.</li>
-</ul>
-<p><b>The AirTrunk Culture</b></p>
-<p>Working at AirTrunk is a once in a lifetime opportunity to fast-track your career and amplify your impact. Whilst you’re helping scale our region’s digital future, we’ll help you Grow@Hyperscale and unleash your full potential.</p>
-<p>The pace in which we operate means you’ll feel an electric atmosphere at AirTrunk. We are a team of challengers and collaborative problem solvers who break new ground every day. We do this by living our values, going above and beyond, and being dynamic, transparent, and responsive.</p>
-<p>Every AirTrunker brings their own unique background and diverse perspective to find solutions to problems that matter. We make sure you have everything you need to make your mark and thrive in a flexible and safe working environment, where everyone feels welcome. Our benefits empower AirTrunkers to stay positively charged.</p>
-<p>Now’s your chance to [Grow@Hyperscale](mailto:Grow@Hyperscale).</p>
-<p><b><i>To all recruitment agencies: AirTrunk does not accept agency resumes. Please do not forward resumes to our jobs alias, AirTrunk employees or any other organisation location. AirTrunk is not responsible for any fees related to unsolicited resumes.</b></i></p>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
@@ -359635,49 +358259,6 @@
 <li>DWDM (Dense Wavelength Division Multiplexing) and SDH (Synchronous Digital Hierarchy) technologies knowledge</li>
 <li>Proficiency with OTDR (Optical Time-Domain Reflectometer), BER (Bit Error Rate) test and Network Management Systems (NMS) knowledge</li>
 </ul>]]></description>
-    <jobtype><![CDATA[fulltime]]></jobtype>
-    <email><![CDATA[richard.low@sourceo.io]]></email>
-  </job>
-  <job>
-    <referencenumber><![CDATA[6a9532b2c57c430f9117c62b]]></referencenumber>
-    <requisitionid><![CDATA[6a9532b2c57c430f9117c62b]]></requisitionid>
-    <url><![CDATA[https://dcjobs.asia/job/6a9532b2c57c430f9117c62b?src=indeed]]></url>
-    <title><![CDATA[Senior Software Engineer]]></title>
-    <date><![CDATA[2026-08-31T07:52:18.028Z]]></date>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <city><![CDATA[Singapore]]></city>
-    <state><![CDATA[Singapore]]></state>
-    <country><![CDATA[SG]]></country>
-    <description><![CDATA[<p><b>Company:</b>Singtel Group</p>
-<p>At Singtel, we believe in the strength of a vibrant,diverse and inclusive workforce where backgrounds, perspectives and life experiences of our people help us innovate and create strong connections with our customers. We strive to ensure all our people practices are non-discriminatory and provide a fair, performance-based work culture that is diverse,inclusive and collaborative.</p>
-<p>Join us and experience what it’s like to be with an Employer of Choice<i>. Together,let’s create a brighter digital future for all. </i>Awarded at the HR Fest Awards 2020.</p>
-<p>Singtel Networks, the most established telecommunications infrastructure provider in Singapore is transforming to enable the digital generation of tomorrow. We are introducing new capabilities in 5G, Cloud, Analytics, Digital Commerce, Software Engineering, Cyber Security to enhance our core competencies and deliver innovative and differentiated Mobile and Fixed services (Broadband, TV and Telephony) for our customers. We are committed to celebrating inclusion and diversity and is a strong believer to upskill and nurture all individuals. Come join us today as we build Singtel’s Networks of tomorrow, and Empower Every Generation to live, work and play in new ways!</p>
-<p><b>Make an Impact:</b></p>
-<ul>
-<li>Design, develop and maintain enterprise grade, highly scalable and high performing software solutions that meet both functional and technical requirements including security requirements.</li>
-<li>Design and develop microservices and APIs using various technologies (e.g. Java).</li>
-<li>Develop and automate the testing for the software solution including the unit testing, backend integration testing, frontend user interface testing and end to end testing.</li>
-<li>Works with the Quality Assurance (QA) teams and other internal teams to ensure assigned defects/enhancements are validated, documented and resolved appropriately.</li>
-<li>Works with the operation teams and other internal teams to facilitate root cause analysis of application issues.</li>
-<li>Familiar with best practices on coding, testing, code reviews, version control, continuous integration, continuous deployment and documentation.</li>
-<li>Familiar with best practices on coding, testing, code reviews, version control, continuous integration, continuous deployment and documentation.</li>
-<li>Gathering functional requirements and developing technical specifications &amp; project/test planning as well as participate in project meetings and discussion.</li>
-<li>Reviewing designs and code output from development team and results produced by QA teams.</li>
-<li>Continuously evaluate industry trends for opportunities to utilize new technologies and methodologies, and implement these into the solution stack as appropriate.</li>
-</ul>
-<p><b>Skills for Success:</b></p>
-<ul>
-<li>Degree in IT/Computer Science/Computer Engineering or relevant discipline.</li>
-<li>At least 3 to 5 years of relevant experience in software development using agile or DevOps methodology.</li>
-<li>3 years of microservices development experience with technologies such as Java, Python, Apache Camel, Spring Boot, etc.</li>
-<li>2 years of experience with container technology such as Docker and Kubernetes.</li>
-<li>2 years of relevant experience in Linux and open sourced based development.</li>
-<li>At least 2 project utilizing DevOps and software automation with unit testing and functional testing</li>
-<li>Experience with at least 2 databases such as MariaDB/PostgreSQL and MongoDB</li>
-<li>Experience in EFK stack and Prometheus/Grafana and Restful APIs</li>
-</ul>
-<p><b>Hiring Manager:</b><b>Devanshu Pahuja</b></p>
-<p><b>Talent Acquisition Manager: Kimberley Tan</b></p>]]></description>
     <jobtype><![CDATA[fulltime]]></jobtype>
     <email><![CDATA[richard.low@sourceo.io]]></email>
   </job>
